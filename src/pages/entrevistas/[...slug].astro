@@ -143,6 +143,34 @@ if (ogFoto) {
      reverso, a regra que faz o título se destacar em vez de sumir no itálico */
   .entrevista-prose :global(em a) { font-style: normal; }
 
+  /* notação formal no meio da frase (K ⊨ α, P(E | S)…): não hifeniza,
+     senão o navegador parte nomes de predicado como se fossem palavras */
+  .entrevista-prose :global(.mat) { -webkit-hyphens: none; hyphens: none; }
+  .entrevista-prose :global(.mat sub),
+  .entrevista-prose :global(.mat sup) { font-size: 0.72em; line-height: 0; }
+
+  /* referências bibliográficas ao pé de entrevista com citações: corpo menor,
+     alinhado à esquerda, para não competir com a fala */
+  .entrevista-prose :global(.refs) { margin-top: 2.4em; }
+  .entrevista-prose :global(.refs p) {
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    text-align: left;
+    -webkit-hyphens: none;
+    hyphens: none;
+    overflow-wrap: anywhere;
+    margin-top: 0.75em;
+  }
+  .entrevista-prose :global(.refs p:first-child) {
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+  .entrevista-prose :global(.refs p:first-child strong) { color: inherit; font-weight: 500; }
+
   /* áudio original da resposta, quando a entrevista foi respondida por voz.
      Fica recolhido: quem quiser só ler não esbarra nele. */
   .entrevista-prose :global(details.audio-resposta) { margin: 1.4em 0 2.2em; }
