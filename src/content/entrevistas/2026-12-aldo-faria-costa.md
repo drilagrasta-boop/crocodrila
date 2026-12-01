@@ -4,6 +4,9 @@ papel: "Matemático e perito em computação forense · mestrando em Gestão e O
 titulo: "Nem toda nitidez é prova"
 data: 2026-12-01
 resumo: "Sobre o sinal escondido no espectro, a integridade de um arquivo e o que, diante de um resultado que ainda espera explicação, continua sendo humano."
+foto: "/entrevistas/aldo-faria-costa-og.jpg"
+foto_avatar: "/entrevistas/aldo-faria-costa-avatar.jpg"
+foto_legenda: "Função zeta"
 curadoria: "Manuel David Masseno"
 rascunho: false
 ---
