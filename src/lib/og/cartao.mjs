@@ -66,3 +66,21 @@ export async function gerarArte(arteDataUri, largura, altura) {
   const svg = await satori(arvore, { width: 800, height: 800, fonts: carregarFontes() });
   return new Resvg(svg, { fitTo: { mode: 'width', value: 800 } }).render().asPng();
 }
+
+// Cartão quadrado da AutonomIA, o mesmo de scripts/gerar-cartao-autonomia.mjs: o desenho, o
+// número com dois dígitos ("Nº 01") e o link da seção, na moldura tracejada de cantos redondos.
+// Desde o nº 1 é a imagem de compartilhamento de cada edição (pedido da editora em 02/12/2026);
+// o piloto mantém o selo redondo com que foi compartilhado.
+export async function gerarCartaoAutonomia(numero, arteDataUri, largura = 800) {
+  const rotulo = `Nº ${String(Number(numero)).padStart(2, '0')}`;
+  const arteW = Math.round(720 * 0.9);
+  const arvore = el('div', { display: 'flex', width: 1080, height: 1080, backgroundColor: C.papel, alignItems: 'center', justifyContent: 'center' }, [
+    el('div', { display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', width: 970, height: 970, border: `10px dashed ${C.terracota}`, borderRadius: 64 }, [
+      texto({ fontFamily: 'Fraunces', fontWeight: 600, display: 'flex', fontSize: Math.round(38 * 1.7), letterSpacing: 1, color: C.terracota, marginBottom: 24 }, rotulo),
+      { type: 'img', props: { src: arteDataUri, width: arteW, height: Math.round(arteW * 0.9), style: {} } },
+      texto({ fontFamily: 'JetBrains Mono', fontWeight: 500, display: 'flex', fontSize: 38, letterSpacing: 2, color: C.terracota, marginTop: 36 }, 'crocodrila.netlify.app/autonomia'),
+    ]),
+  ]);
+  const svg = await satori(arvore, { width: 1080, height: 1080, fonts: carregarFontes() });
+  return new Resvg(svg, { fitTo: { mode: 'width', value: largura } }).render().asPng();
+}
