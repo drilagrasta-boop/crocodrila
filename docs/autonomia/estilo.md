@@ -51,12 +51,17 @@ antes da redação e o entrega a cada redator e conferente.
     elpais.com, nytimes.com) se leem pelo navegador da editora. O El País bloqueia a rede depois
     de poucas navegações automáticas: pedir à editora que cole o texto. Nunca contornar bloqueio
     com identidade falsa ou cabeçalho forjado.
+17. **Acréscimo depois da publicação** (decisão de 02/12/2026, no nº 1): passa pela conferência
+    como qualquer trecho novo, pela prévia e pelo aval da editora, e a edição ganha nota de
+    atualização no rodapé, pelo campo `atualizacao` do frontmatter. Molde: "Atualizada em 2 de
+    dezembro de 2026, para acrescentar ao Contraponto o Observatório Goiano das Comunidades
+    Quilombolas." A nota diz a data e o que mudou, sem repetir o conteúdo.
 
 ## Produção (técnico)
 
-17. **Prévia local estável:** gerar o site com os rascunhos numa pasta temporária
+18. **Prévia local estável:** gerar o site com os rascunhos numa pasta temporária
     (`MOSTRAR_RASCUNHOS=1 npx astro build --outDir <pasta temporária>`) e servir essa pasta
     (`python -m http.server 4321 --bind 127.0.0.1`). Regenerar a cada alteração e reabrir a
     página. Não usar `astro dev` para a prévia: no Windows ele perde o cache depois de salvar o
     arquivo, e reinícios deixam processos órfãos disputando a mesma pasta `.astro`.
-18. **Encerrar os servidores** que a sessão abriu ao terminar.
+19. **Encerrar os servidores** que a sessão abriu ao terminar.

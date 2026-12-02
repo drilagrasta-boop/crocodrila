@@ -196,6 +196,9 @@ indicar o tema; as fontes abaixo são as que sustentaram o piloto.
 | BBC News Brasil | https://www.bbc.com/portuguese | Aberto | agente pelo script de leitura da conferência; a ferramenta comum de leitura é recusada pelo site | Jornalismo | Português (BR) | Não conferido | 20/11/2026 | Reportagem sobre os awá isolados, lida em 25/11/2026. |
 | Funai — notícias e notas oficiais | https://www.gov.br/funai/pt-br/assuntos/noticias | Aberto | navegador ou script de leitura | Primária | Português (BR) | Não conferido | 17/11/2026 | Nota oficial sobre os awá na Terra Indígena Arariboia, lida em 25/11/2026. Dá a posição do governo quando a imprensa só a resume. |
 | Survival Brasil | https://www.survivalbrasil.org/ | Aberto (não lido diretamente) | só pista | Primária (sociedade civil) | Português (BR) | Não conferido | não confirmada | Origem de boa parte do que a BBC relata sobre povos isolados; no piloto entrou só por meio da BBC. |
+| Observatório Goiano das Comunidades Quilombolas (TJGO) | https://observatorioquilombola.tjgo.jus.br/ | Aberto | só navegador (aplicação JavaScript: a leitura automática traz apenas "Carregando o Observatório…") | Primária (base de dados) | Português (BR) | Não há | no ar em 02/12/2026 (lançado em 06/11/2026) | Iniciativa do LI²A da Escola Judicial de Goiás. Páginas úteis: inicial (números da base), `#/contexto/observatorio` e `#/metodologia`. Lida em 02/12/2026 para o nº 1. A prefeitura de Cavalcante divulgou outro endereço (observatorioquilombolago.com.br); usar o do TJGO. |
+| Liras da Liberdade | https://www.lirasdaliberdade.com.br/ | Aberto | agente | Jornalismo | Português (BR) | Não conferido | não confirmada (a página mostra só "há um mês" em 02/12/2026) | Cobriu o observatório quilombola de Goiás e a Sawabona do TJGO, com falas de quilombolas. A data aparece só relativa ("há um mês"). |
+| Conaq | https://conaq.org.br/ | Aberto | navegador (HTTP 406 para robô) | Primária (movimento social) | Português (BR) | Não conferido | depois de 30/11/2026 (texto e carta sobre o ato do Planalto) | Voz das comunidades quilombolas; ler antes de dizer que a comunidade não falou (estilo, item 12). |
 
 ## Brasil (Papo Amarelo)
 
@@ -279,6 +282,12 @@ Nunca contornar o bloqueio. Caminho que funcionou em cada caso:
 | The Guardian | barra a leitura automática | navegador da editora, ou fonte primária do fato citado |
 | El País | bloqueia depois de poucas navegações | pedir à editora que cole o texto |
 | SIS (sis.sirp.pt) | verificação ao leitor | a editora resolve no navegador |
+| TJGO (tjgo.jus.br, notícias da Ejug) | HTTP 403 para robô; em 02/12/2026, às 19h34 UTC, também 502 (Cloudflare) no navegador | navegador da editora; se o tribunal estiver fora do ar, fonte oficial de terceiro (prefeitura, órgão parceiro) com atribuição na frase |
+| O Popular e Jornal Opção (Goiás) | HTTP 403 para robô | navegador da editora |
+| Observatório quilombola do TJGO | não barra, mas é aplicação JavaScript | navegador (ou Playwright); a leitura automática não traz o texto |
 
+A ficha de tramitação da Câmara (`camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=<id>`)
+abre no navegador; para saber se houve parecer ou voto, ver "Histórico de Pareceres,
+Substitutivos e Votos" (PL 2338: `idProposicao=2487262`).
 Para votações da Câmara, a API de dados abertos (`dadosabertos.camara.leg.br/api/v2/eventos/<id>/pauta`) responde sem bloqueio.
 Para manifestações de órgãos americanos, ler o comunicado oficial (comissões da House) antes da imprensa.
