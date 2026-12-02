@@ -265,3 +265,20 @@ Observação sobre a rubrica "Vozes críticas": Import AI (cofundador da Anthrop
 - Fontes sindicais (UNI, ITUC, CUT, DIEESE): não puderam ser verificadas.
 - Formação: frente sem fontes verificadas (ver acima).
 - Veículos da amostra do professor Masseno: a verificar um a um.
+
+## Sites que barram leitura automática (registro do nº 1, 02/12/2026)
+
+Nunca contornar o bloqueio. Caminho que funcionou em cada caso:
+
+| Site | O que acontece | Caminho |
+|---|---|---|
+| Nasdaq (histórico de cotações) | barra robô | API de gráficos do Yahoo Finance (`query1.finance.yahoo.com/v8/finance/chart/<símbolo>`); link na edição para `finance.yahoo.com/quote/<símbolo>/history/` |
+| Stooq | verificação anti-robô | não usar |
+| Diário Oficial da União (in.gov.br) | recusa a busca, até pelo navegador da editora ("Request Rejected") | lista de decretos do ano no Portal da Legislação do Planalto (`portaldalegislacao.presidencia.gov.br/pages/anos/decretos-AAAA.html`), que traz a data de publicação no DOU |
+| Conaq (conaq.org.br) | HTTP 406 para robô | navegador da editora |
+| The Guardian | barra a leitura automática | navegador da editora, ou fonte primária do fato citado |
+| El País | bloqueia depois de poucas navegações | pedir à editora que cole o texto |
+| SIS (sis.sirp.pt) | verificação ao leitor | a editora resolve no navegador |
+
+Para votações da Câmara, a API de dados abertos (`dadosabertos.camara.leg.br/api/v2/eventos/<id>/pauta`) responde sem bloqueio.
+Para manifestações de órgãos americanos, ler o comunicado oficial (comissões da House) antes da imprensa.
