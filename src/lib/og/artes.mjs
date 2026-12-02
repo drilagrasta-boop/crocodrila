@@ -358,31 +358,38 @@ export const ARTES_HOBBY = {
       <path d="M152,92 q10,0 18,-6"/>
     </g>
   </svg>`,
-  // Dezembro: livro aberto sob a vela, relógio na meia-noite e a voz saindo da página.
+  // Dezembro: o galo da missa, o livro aberto no chão, a voz subindo da página e a lua da noite de Natal.
   'missa-do-galo': `<svg width="200" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <line x1="16" y1="140" x2="184" y2="140" stroke="#1d2b24" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="42" cy="38" r="20" fill="#fffdf6" stroke="#1d2b24" stroke-width="2.2"/>
-    <line x1="42" y1="38" x2="42" y2="23" stroke="#1d2b24" stroke-width="2.4" stroke-linecap="round"/>
-    <line x1="42" y1="38" x2="42" y2="28" stroke="#9c4a2e" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="42" cy="38" r="2.4" fill="#1d2b24"/>
-    <path d="M38,108 L100,98 L100,134 L38,138 Z" fill="#fffdf6" stroke="#1d2b24" stroke-width="2.2" stroke-linejoin="round"/>
-    <path d="M100,98 L162,108 L162,138 L100,134 Z" fill="#fffdf6" stroke="#1d2b24" stroke-width="2.2" stroke-linejoin="round"/>
-    <line x1="100" y1="98" x2="100" y2="134" stroke="#c49a3a" stroke-width="2"/>
+    <line x1="10" y1="140" x2="190" y2="140" stroke="#1d2b24" stroke-width="2" stroke-linecap="round"/>
+    <path d="M172,14 A15,15 0 1 0 188,38 A12,12 0 0 1 172,14 Z" fill="#c49a3a" stroke="#1d2b24" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="146" cy="22" r="1.8" fill="#c49a3a"/>
+    <circle cx="126" cy="38" r="1.4" fill="#c49a3a"/>
+    <path d="M30,104 C14,94 10,72 20,58 C24,78 30,90 40,98 Z" fill="#3c5a45" stroke="#1d2b24" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M30,110 C10,108 4,90 8,76 C16,94 26,102 38,104 Z" fill="#3c5a45" stroke="#1d2b24" stroke-width="1.8" stroke-linejoin="round"/>
+    <line x1="46" y1="116" x2="43" y2="140" stroke="#1d2b24" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="56" y1="116" x2="59" y2="140" stroke="#1d2b24" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M60,98 L63,80 L78,80 L74,102 Z" fill="#c49a3a" stroke="#1d2b24" stroke-width="2" stroke-linejoin="round"/>
+    <ellipse cx="50" cy="104" rx="22" ry="15" fill="#c49a3a" stroke="#1d2b24" stroke-width="2.2"/>
+    <path d="M36,100 q14,-8 26,1 q-6,11 -20,6 q-6,-2 -6,-7 Z" fill="#9c4a2e" stroke="#1d2b24" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M63,74 q1,-8 5,-3 q3,-7 6,-1 q5,-4 4,4 Z" fill="#9c4a2e" stroke="#1d2b24" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="70" cy="81" r="9" fill="#c49a3a" stroke="#1d2b24" stroke-width="2"/>
+    <path d="M78,77 L87,80 L78,83 Z" fill="#9c4a2e" stroke="#1d2b24" stroke-width="1.6" stroke-linejoin="round"/>
+    <ellipse cx="76" cy="91" rx="3" ry="4.5" fill="#9c4a2e" stroke="#1d2b24" stroke-width="1.4"/>
+    <circle cx="72" cy="79" r="1.8" fill="#1d2b24"/>
+    <path d="M94,122 L139,113 L184,122 L184,140 L94,140 Z" fill="#9c4a2e" stroke="#1d2b24" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M98,121 L139,110 L139,136 L98,137 Z" fill="#fffdf6" stroke="#1d2b24" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M139,110 L180,121 L180,137 L139,136 Z" fill="#fffdf6" stroke="#1d2b24" stroke-width="2" stroke-linejoin="round"/>
+    <line x1="139" y1="110" x2="139" y2="136" stroke="#c49a3a" stroke-width="2"/>
     <g stroke="#3c5a45" stroke-width="1.6" stroke-linecap="round">
-      <line x1="48" y1="114" x2="90" y2="107"/>
-      <line x1="48" y1="122" x2="90" y2="115"/>
-      <line x1="48" y1="130" x2="78" y2="126"/>
-      <line x1="110" y1="108" x2="152" y2="115"/>
-      <line x1="110" y1="116" x2="152" y2="123"/>
+      <line x1="104" y1="125" x2="133" y2="118"/>
+      <line x1="104" y1="131" x2="133" y2="125"/>
+      <line x1="145" y1="118" x2="174" y2="125"/>
+      <line x1="145" y1="125" x2="166" y2="130"/>
     </g>
-    <rect x="166" y="94" width="14" height="42" rx="2" fill="#f2e9d2" stroke="#1d2b24" stroke-width="2"/>
-    <ellipse cx="173" cy="137" rx="12" ry="3.5" fill="#9c4a2e" stroke="#1d2b24" stroke-width="2"/>
-    <line x1="173" y1="94" x2="173" y2="88" stroke="#1d2b24" stroke-width="1.6"/>
-    <path d="M173,88 q-7,-9 0,-22 q7,13 0,22 Z" fill="#c49a3a" stroke="#1d2b24" stroke-width="1.6" stroke-linejoin="round"/>
-    <g stroke="#9c4a2e" stroke-width="2.2" stroke-linecap="round" fill="none">
-      <path d="M86,84 q6,-8 0,-16"/>
-      <path d="M98,88 q10,-14 0,-28"/>
-      <path d="M110,92 q14,-20 0,-40"/>
+    <g stroke="#9c4a2e" stroke-width="2.4" stroke-linecap="round" fill="none">
+      <path d="M126,100 q13,-7 26,0"/>
+      <path d="M119,88 q20,-11 40,0"/>
+      <path d="M112,76 q27,-15 54,0"/>
     </g>
   </svg>`,
 };
