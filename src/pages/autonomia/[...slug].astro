@@ -87,6 +87,7 @@ const chamadas = destaques.map((d) => {
       </div>
       <p class="aviso measure">{AVISO_AUTONOMIA}</p>
       <p class="aviso measure">{DECLARACAO_IA}</p>
+      {entry.data.atualizacao && <p class="aviso measure">{entry.data.atualizacao}</p>}
       <hr class="rule" />
       <nav class="prevnext" aria-label="Navegação entre edições da AutonomIA">
         {anterior ? (

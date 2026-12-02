@@ -130,6 +130,7 @@ const autonomia = defineCollection({
     destaques: z.array(z.union([z.string(), z.object({ texto: z.string(), nota: z.string() })])).default([]),
     autor: z.string().default('Adriana Aneli'),
     rascunho: z.boolean().default(false), // true = não publica
+    atualizacao: z.string().optional(), // nota de atualização pós-publicação, exibida no rodapé
   }),
 });
 
