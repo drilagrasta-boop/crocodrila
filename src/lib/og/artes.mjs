@@ -358,6 +358,33 @@ export const ARTES_HOBBY = {
       <path d="M152,92 q10,0 18,-6"/>
     </g>
   </svg>`,
+  // Dezembro: livro aberto sob a vela, relógio na meia-noite e a voz saindo da página.
+  'missa-do-galo': `<svg width="200" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <line x1="16" y1="140" x2="184" y2="140" stroke="#1d2b24" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="42" cy="38" r="20" fill="#fffdf6" stroke="#1d2b24" stroke-width="2.2"/>
+    <line x1="42" y1="38" x2="42" y2="23" stroke="#1d2b24" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="42" y1="38" x2="42" y2="28" stroke="#9c4a2e" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="42" cy="38" r="2.4" fill="#1d2b24"/>
+    <path d="M38,108 L100,98 L100,134 L38,138 Z" fill="#fffdf6" stroke="#1d2b24" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M100,98 L162,108 L162,138 L100,134 Z" fill="#fffdf6" stroke="#1d2b24" stroke-width="2.2" stroke-linejoin="round"/>
+    <line x1="100" y1="98" x2="100" y2="134" stroke="#c49a3a" stroke-width="2"/>
+    <g stroke="#3c5a45" stroke-width="1.6" stroke-linecap="round">
+      <line x1="48" y1="114" x2="90" y2="107"/>
+      <line x1="48" y1="122" x2="90" y2="115"/>
+      <line x1="48" y1="130" x2="78" y2="126"/>
+      <line x1="110" y1="108" x2="152" y2="115"/>
+      <line x1="110" y1="116" x2="152" y2="123"/>
+    </g>
+    <rect x="166" y="94" width="14" height="42" rx="2" fill="#f2e9d2" stroke="#1d2b24" stroke-width="2"/>
+    <ellipse cx="173" cy="137" rx="12" ry="3.5" fill="#9c4a2e" stroke="#1d2b24" stroke-width="2"/>
+    <line x1="173" y1="94" x2="173" y2="88" stroke="#1d2b24" stroke-width="1.6"/>
+    <path d="M173,88 q-7,-9 0,-22 q7,13 0,22 Z" fill="#c49a3a" stroke="#1d2b24" stroke-width="1.6" stroke-linejoin="round"/>
+    <g stroke="#9c4a2e" stroke-width="2.2" stroke-linecap="round" fill="none">
+      <path d="M86,84 q6,-8 0,-16"/>
+      <path d="M98,88 q10,-14 0,-28"/>
+      <path d="M110,92 q14,-20 0,-40"/>
+    </g>
+  </svg>`,
 };
 
 // Selo da AutonomIA (nov/2026, a pedido da editora): a Crocodrila de óculos, sentada numa
