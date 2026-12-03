@@ -77,7 +77,7 @@ Sugestão de caixa no fim da próxima edição, depois do "No radar da próxima 
 ## Pontos para conferir antes de postar
 
 - "Natal na barca" não está em domínio público. O link é para o texto publicado pela Academia Brasileira de Letras (página de 17/12/2025, sem indicação do livro de origem nem nota de autorização). A página não cita trechos além da primeira frase e de "tudo era silêncio e treva".
-- Datas de Lygia: a página usa 1918–2022. Por muito tempo se deu 1923 como ano de nascimento, e a própria Academia ainda o informa; documentos revelados em 2022 apontam 19/4/1918.
+- Datas de Lygia: a página não dá o ano de nascimento nem o de morte, por decisão da editora. Há divergência pública (1918 nos documentos revelados em 2022; 1923 no site da Academia, ano que a própria autora divulgava); os textos de divulgação também não citam datas dela.
 - Detalhes do enredo (barca tosca, lanterna, velho bêbado, mãe com o filho doente a caminho do médico, grito do bilheteiro) conferidos no texto da Academia. O texto não marca se quem narra é homem ou mulher; por isso a página diz "quem narra".
 - "Cerca de duas mil palavras" e "uns quinze minutos" são estimativas, não contagem exata.
 - Textos alternativos (Machado, Várzea, Ribeiro Filho, Mário de Andrade, Bilac) conferidos no Wikisource, salvo "O peru de Natal", conferido no texto integral da Fantástica Cultural (https://www.fantasticacultural.com.br/artigo/874/peru_de_natal_-_mario_de_andrade__conto_completo). O domínio público de Mário (desde 1º/1/2016) foi confirmado em notícias de janeiro de 2016 (PublishNews, Jornal do Brasil, Uai).

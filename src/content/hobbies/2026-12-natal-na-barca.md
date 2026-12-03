@@ -35,7 +35,7 @@ nenhuma das duas vai esquecer a noite.**
 
 ## O conto
 
-Nossa sugestão é **"Natal na barca"**, de Lygia Fagundes Telles (1918–2022), que a
+Nossa sugestão é **"Natal na barca"**, de Lygia Fagundes Telles, que a
 Academia Brasileira de Letras, da qual ela fez parte, publica na íntegra no seu site.
 
 A primeira frase já dá o tom:
