@@ -393,10 +393,10 @@ export const ARTES_HOBBY = {
     </g>
   </svg>`,
   // Dezembro (troca): a barca no rio escuro, a lanterna de luz vacilante, a mãe de manto
-  // com o filho no colo, a lua entre nuvens da noite de Natal.
+  // com o filho no colo, a lua e as estrelas da noite de Natal.
   'natal-na-barca': `<svg width="200" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M176,14 A15,15 0 1 0 190,38 A12,12 0 0 1 176,14 Z" fill="#c49a3a" stroke="#1d2b24" stroke-width="1.8" stroke-linejoin="round"/>
-    <path d="M128,40 q2,-10 13,-8 q5,-9 15,-3 q11,-3 12,8 q7,2 4,9 L132,46 q-7,0 -4,-6 Z" fill="#f2e9d2" stroke="#1d2b24" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="146" cy="40" r="1.6" fill="#c49a3a"/>
     <circle cx="22" cy="20" r="1.8" fill="#c49a3a"/>
     <circle cx="44" cy="34" r="1.4" fill="#c49a3a"/>
     <circle cx="100" cy="16" r="1.6" fill="#c49a3a"/>

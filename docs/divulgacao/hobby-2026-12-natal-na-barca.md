@@ -8,10 +8,10 @@ Este arquivo fica em `docs/`, fora de `public/`, e não vai para o site. Substit
 
 Dica: o LinkedIn tende a reduzir o alcance de posts com link no corpo. Se preferir, tire a linha do link, publique e cole o endereço no primeiro comentário.
 
-Imagem: `hobby-2026-12-natal-na-barca.png` (1080x1080), nesta mesma pasta. Gerada com:
+Imagem: `hobby-2026-12-natal-na-barca-v2.png` (1080x1080), nesta mesma pasta, sem a nuvem junto da lua. A primeira versão, com a nuvem, ficou como `hobby-2026-12-natal-na-barca.png`. Gerada com:
 
 ```
-node scripts/gerar-cartao-hobby.mjs "DEZEMBRO" natal-na-barca "Natal na barca" "Leia um conto de Lygia Fagundes Telles em voz alta, para alguém, na noite de Natal." docs/divulgacao/hobby-2026-12-natal-na-barca.png
+node scripts/gerar-cartao-hobby.mjs "DEZEMBRO" natal-na-barca "Natal na barca" "Leia um conto de Lygia Fagundes Telles em voz alta, para alguém, na noite de Natal." docs/divulgacao/hobby-2026-12-natal-na-barca-v2.png
 ```
 
 ---
