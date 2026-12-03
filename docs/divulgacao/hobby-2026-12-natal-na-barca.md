@@ -36,11 +36,13 @@ https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/
 
 A máquina lê qualquer texto, com o timbre que você escolher, sem tropeçar nem tomar fôlego. Só não sabe para quem está lendo.
 
-Ler para alguém é outra coisa: é perceber quando quem ouve se inclina, quando se distrai, quando a frase pede silêncio. O Habemos Hobby nasceu como contraponto ao uso da inteligência artificial, e o convite de dezembro é justamente esse.
+Ler para uma pessoa é outra coisa: é perceber quando ela se inclina, quando se distrai, quando a frase pede silêncio.
 
-Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles. Numa noite de Natal, uma barca tosca atravessa um rio, iluminada por uma lanterna de luz vacilante. A bordo, quem narra, um velho bêbado adormecido num banco e uma jovem mãe com o filho doente no colo. As falas são poucas, e cada uma pesa. Um conto feito para aprender que ler alto não é ler forte.
+🐊 O Habemos Hobby nasceu como contraponto ao uso da inteligência artificial, e o convite de dezembro é justamente esse.
 
-O plano: duas semanas de ensaio, uma de leitura de ponta a ponta e, até a véspera de Natal, a leitura para alguém. Quem preferir outro texto encontra na página "Missa do Galo", de Machado de Assis, e mais cinco contos e poemas natalinos.
+Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles. Numa noite de Natal, uma barca tosca atravessa um rio, iluminada por uma lanterna de luz vacilante. A bordo, quem narra, um velho bêbado adormecido num banco e uma jovem mãe com o filho doente no colo. As falas são poucas, e cada uma pesa. Um conto feito para aprender o poder das nuances da voz.
+
+O plano: duas semanas de ensaio, uma de leitura de ponta a ponta e, até a véspera de Natal, a leitura para uma pessoa. Quem preferir outro texto encontra na página "Missa do Galo", de Machado de Assis, e mais cinco contos e poemas natalinos.
 
 https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/
 
