@@ -14,6 +14,8 @@ Imagem: `hobby-2026-12-natal-na-barca-v2.png` (1080x1080), nesta mesma pasta, se
 node scripts/gerar-cartao-hobby.mjs "DEZEMBRO" natal-na-barca "Natal na barca" "Leia um conto de Lygia Fagundes Telles em voz alta, para alguém, na noite de Natal." docs/divulgacao/hobby-2026-12-natal-na-barca-v2.png
 ```
 
+Versões para o Instagram, nesta mesma pasta, com a mesma arte e a mesma frase: `hobby-2026-12-natal-na-barca-feed.png` (1080x1350, feed vertical) e `hobby-2026-12-natal-na-barca-stories.png` (1080x1920, com o alto e o pé livres para a interface dos stories). Geradas com o mesmo comando, trocando o nome do arquivo e acrescentando `feed` ou `stories` no fim.
+
 ---
 
 ## LinkedIn, versão curta
@@ -70,6 +72,50 @@ Plano de ensaio, conto na íntegra e outras leituras natalinas: https://crocodri
 
 ---
 
+## Buttondown: e-mail avulso
+
+Como usar: no Buttondown, crie um novo e-mail, cole o assunto e o texto de pré-visualização nos campos próprios e o corpo (Markdown) no editor. O rodapé com o link de descadastro o Buttondown acrescenta sozinho.
+
+### Assunto
+
+Habemos Hobby de dezembro: um conto, em voz alta, para uma pessoa
+
+Alternativas:
+- Natal na barca: o presente que a máquina não sabe dar
+- Dezembro no Habemos Hobby: ler para alguém na noite de Natal
+
+### Texto de pré-visualização
+
+A máquina lê qualquer texto, sem tropeçar nem tomar fôlego. Só não sabe para quem está lendo.
+
+### Corpo (Markdown)
+
+Olá,
+
+Saiu o **Habemos Hobby de dezembro**, o último do ano.
+
+![Natal na barca](https://crocodrila.netlify.app/og/hobbies/2026-12-natal-na-barca.png)
+
+A série nasceu como contraponto ao uso da inteligência artificial: a cada mês, uma atividade que nenhuma máquina faz por você. Desde junho, o convite foi olhar, modelar, cozinhar, esperar, escrever à mão e cantar. Dezembro fecha o ano com um gesto antigo: **ler em voz alta, para uma pessoa**.
+
+A máquina lê qualquer texto, com o timbre que você escolher, sem tropeçar nem tomar fôlego. Só não sabe para quem está lendo. Ler para uma pessoa é outra coisa: é entender a frase antes de dizê-la, perceber quando quem ouve se inclina ou se distrai, baixar o tom quando a cena pede. Acontece uma vez, diante de quem está na sala, e não se repete.
+
+**O conto.** Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles, que está na íntegra no site da Academia Brasileira de Letras. Numa noite de Natal, uma barca tosca atravessa um rio, iluminada por uma lanterna de luz vacilante. A bordo, quem narra, um velho bêbado adormecido num banco e uma jovem mãe com o filho doente no colo. As falas são poucas, e cada uma pesa. Um conto feito para aprender o poder das nuances da voz.
+
+**O plano.** Duas semanas de ensaio, primeiro em silêncio, depois em voz alta, um trecho por dia. Na terceira, o conto inteiro, de ponta a ponta. E, até a noite de 24, a leitura para uma pessoa. São uns quinze minutos. Sem gravar, sem postar, sem tela na mão.
+
+**Se preferir outro texto.** A página sugere mais seis leituras de Natal, todas em domínio público: "Missa do Galo" e o "Soneto de Natal", de Machado de Assis; "O peru de Natal", de Mário de Andrade; "Conto de Natal", de Virgílio Várzea; "O Natal dos Coleirinhos", de Domingos Ribeiro Filho; e o poema "Natal", de Olavo Bilac. Cada uma com uma linha sobre o tema, para escolher a que combina com a sua noite.
+
+**[Ver o hobby de dezembro](https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/)**
+
+Fez o convite? Conte para a gente respondendo a este e-mail. Ou não conte para ninguém, que também é o ponto.
+
+Um bom Natal, e até a próxima!
+
+Adriana Aneli
+
+---
+
 ## Buttondown: bloco para a próxima edição do radar
 
 Sugestão de caixa no fim da próxima edição, depois do "No radar da próxima semana".
@@ -86,4 +132,5 @@ Sugestão de caixa no fim da próxima edição, depois do "No radar da próxima 
 - "Cerca de duas mil palavras" e "uns quinze minutos" são estimativas, não contagem exata.
 - Textos alternativos (Machado, Várzea, Ribeiro Filho, Mário de Andrade, Bilac) conferidos no Wikisource, salvo "O peru de Natal", conferido no texto integral da Fantástica Cultural (https://www.fantasticacultural.com.br/artigo/874/peru_de_natal_-_mario_de_andrade__conto_completo). O domínio público de Mário (desde 1º/1/2016) foi confirmado em notícias de janeiro de 2016 (PublishNews, Jornal do Brasil, Uai).
 - Primeira publicação de "O peru de Natal": a Fantástica Cultural diz 1942, no livro *Os filhos da Candinha*; outra fonte consultada diz 1942, na *Revista da Academia Paulista de Letras*. A página dá só o ano e a reunião em *Contos novos* (1947), esta última registrada na segunda fonte.
+- E-mail do Buttondown: a imagem aponta para a imagem de compartilhamento gerada pelo site (/og/hobbies/2026-12-natal-na-barca.png), com a arte da barca; confira se ela já abre no endereço antes de enviar. Para usar o card quadrado (-v2.png), é preciso subi-lo no próprio Buttondown. O e-mail assina só Adriana Aneli, como os das entrevistas; o convite a responder segue o rodapé da página ("ou não mostra pra ninguém, que também é o ponto").
 - A data do hobby no site ficou 01/12, como nos meses anteriores.
