@@ -392,6 +392,30 @@ export const ARTES_HOBBY = {
       <path d="M112,76 q27,-15 54,0"/>
     </g>
   </svg>`,
+  // Dezembro (troca): a barca no rio escuro, a lanterna de luz vacilante, a mãe de manto
+  // com o filho no colo, a lua entre nuvens da noite de Natal.
+  'natal-na-barca': `<svg width="200" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M176,14 A15,15 0 1 0 190,38 A12,12 0 0 1 176,14 Z" fill="#c49a3a" stroke="#1d2b24" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M128,40 q2,-10 13,-8 q5,-9 15,-3 q11,-3 12,8 q7,2 4,9 L132,46 q-7,0 -4,-6 Z" fill="#f2e9d2" stroke="#1d2b24" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="22" cy="20" r="1.8" fill="#c49a3a"/>
+    <circle cx="44" cy="34" r="1.4" fill="#c49a3a"/>
+    <circle cx="100" cy="16" r="1.6" fill="#c49a3a"/>
+    <line x1="56" y1="112" x2="56" y2="56" stroke="#1d2b24" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M56,58 L70,58 L70,64" stroke="#1d2b24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="70" cy="74" r="15" stroke="#c49a3a" stroke-width="1.6" stroke-dasharray="3 4"/>
+    <path d="M64,66 L76,66 L74,82 L66,82 Z" fill="#c49a3a" stroke="#1d2b24" stroke-width="1.8" stroke-linejoin="round"/>
+    <line x1="70" y1="70" x2="70" y2="78" stroke="#9c4a2e" stroke-width="2" stroke-linecap="round"/>
+    <path d="M95,112 C95,92 99,75 112,75 C125,75 129,92 129,112 Z" fill="#3c5a45" stroke="#1d2b24" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="112" cy="86" r="6" fill="#fffdf6" stroke="#1d2b24" stroke-width="1.6"/>
+    <ellipse cx="113" cy="102" rx="10" ry="5" fill="#fffdf6" stroke="#1d2b24" stroke-width="1.6"/>
+    <circle cx="105" cy="101" r="3" fill="#fffdf6" stroke="#1d2b24" stroke-width="1.4"/>
+    <path d="M24,110 L176,110 L160,134 L40,134 Z" fill="#9c4a2e" stroke="#1d2b24" stroke-width="2.2" stroke-linejoin="round"/>
+    <line x1="32" y1="120" x2="168" y2="120" stroke="#1d2b24" stroke-width="1.4"/>
+    <g stroke="#3c5a45" stroke-width="2.2" stroke-linecap="round" fill="none">
+      <path d="M8,140 q12,-6 24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0"/>
+      <path d="M22,150 q12,-6 24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0"/>
+    </g>
+  </svg>`,
 };
 
 // Selo da AutonomIA (nov/2026, a pedido da editora): a Crocodrila de óculos, sentada numa

@@ -11,7 +11,7 @@ materiais:
   - "Uns vinte minutos por dia, num canto onde a leitura não incomode ninguém"
   - "Uma pessoa disposta a ouvir, de preferência na véspera de Natal"
 tags: ["analógico", "voz", "leitura", "sem entregável"]
-rascunho: false
+rascunho: true  # substituído por 2026-12-natal-na-barca
 ---
 
 Em junho o convite foi olhar. Em julho, modelar. Em agosto, cozinhar. Em setembro,
@@ -109,9 +109,14 @@ deu para sentir a diferença?
 
 ## Se preferir outro texto
 
-Todos com cara de Natal e em domínio público. Os do Wikisource vêm na grafia antiga,
-como o de Machado.
+Todos com cara de Natal e de leitura livre: o primeiro no site da Academia Brasileira de
+Letras, os demais em domínio público. Os do Wikisource vêm na grafia antiga, como o de
+Machado.
 
+- [**"Natal na barca"**, de Lygia Fagundes Telles](https://www.academia.org.br/noticias/natal-na-barca-conto-de-lygia-fagundes-telles)
+  (1918–2022), publicado pela Academia Brasileira de Letras. Na noite de Natal, quem
+  narra atravessa um rio numa barca quase vazia, ao lado de um velho bêbado e de uma
+  jovem mãe que leva o filho doente ao médico. Umas 2.000 palavras.
 - [**"Conto de Natal"**, de Virgílio Várzea](https://pt.wikisource.org/wiki/Conto_de_Natal)
   (1863–1941), de *Histórias rústicas* (1901). Véspera de Natal numa vila de pescadores
   de Santa Catarina: dois irmãos órfãos, mandados buscar farinha e açúcar para a mãe
