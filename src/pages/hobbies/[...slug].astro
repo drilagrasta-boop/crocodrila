@@ -67,7 +67,8 @@ const fmt = new Intl.DateTimeFormat('pt-BR', { month: 'long', year: 'numeric', t
   .hb-cat { text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold-deep); }
   .dot { color: var(--line-strong); }
   h1 { margin-top: 0.9rem; }
-  .hb-resumo { margin-top: 1rem; font-size: clamp(1.15rem, 1rem + 0.7vw, 1.4rem); color: var(--ink-soft); font-style: italic; }
+  .hb-resumo { margin-top: 1rem; font-size: clamp(1.15rem, 1rem + 0.7vw, 1.4rem); color: var(--ink-soft); font-style: italic; text-align: justify; text-wrap: pretty; -webkit-hyphens: auto; hyphens: auto; }
+  .hb-body :global(.prose li) { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
 
   .materiais { margin-top: 1.8rem; padding: 1.3rem 1.5rem; background: #fffdf6; border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: var(--radius); max-width: var(--measure); }
   .materiais ul { margin-top: 0.6rem; padding-left: 1.1em; display: flex; flex-direction: column; gap: 0.3rem; }
