@@ -4,7 +4,7 @@ categoria: "Leitura"
 data: 2026-12-01
 arte: "natal-na-barca"
 resumo: "Um conto de Lygia Fagundes Telles, lido em voz alta, para uma pessoa, na véspera de Natal. A máquina lê qualquer texto, com qualquer timbre, para ninguém em especial; aqui é uma leitura só, a sua, para alguém que está na sala."
-desafio: "Ensaie \"Natal na barca\" ao longo de dezembro e, até a noite de 24, leia o conto inteiro em voz alta para uma pessoa. Sem gravar, sem postar, sem pedir à máquina que leia por você."
+desafio: "Ensaie \"Natal na barca\" ao longo de dezembro e, até a noite de 24, leia o conto inteiro em voz alta para alguém. Sem gravar, sem postar, sem pedir à máquina que leia por você."
 materiais:
   - "O conto, impresso, para poder marcar a lápis"
   - "Um lápis, para sublinhar onde respirar e onde mudar de voz"
@@ -25,7 +25,7 @@ A máquina já lê qualquer coisa. Basta colar o texto e escolher a voz: grave, 
 com sotaque, no ritmo que quiser. Ela não tropeça, não perde a linha e não precisa
 respirar. Também não sabe para quem está lendo.
 
-Ler para uma pessoa é outra coisa. Você precisa entender a frase antes de
+Ler para alguém é outra coisa. Você precisa entender a frase antes de
 dizê-la, decidir onde para, perceber quando quem ouve se distraiu e baixar a voz
 quando a cena pede. A leitura muda conforme quem está na sala. É o oposto de um
 arquivo de áudio: acontece uma vez, diante de quem está ouvindo.

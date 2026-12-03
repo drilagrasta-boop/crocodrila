@@ -18,13 +18,13 @@ node scripts/gerar-cartao-hobby.mjs "DEZEMBRO" natal-na-barca "Natal na barca" "
 
 ## LinkedIn, versão curta
 
-Em dezembro, o Habemos Hobby propõe um gesto antigo: ler em voz alta, para alguém.
+Há presentes que não cabem em embrulho. Ler uma história em voz alta, para alguém, é um deles.
 
-Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles. O conto se passa numa noite de Natal, a Academia Brasileira de Letras o publica na íntegra e ele cabe em uns quinze minutos.
+É esse o convite de dezembro do Habemos Hobby, a série que, todo mês, propõe um contraponto ao uso da inteligência artificial: uma atividade que nenhuma máquina faz por você. Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles: um conto curto, passado numa noite de Natal, que a Academia Brasileira de Letras oferece na íntegra e que se lê em uns quinze minutos.
 
-O convite: ensaiar ao longo do mês e, até a noite de 24, ler a história inteira para uma pessoa. Sem gravar, sem postar, sem deixar que a máquina faça isso por você.
+Ensaie ao longo do mês. Na noite de 24, sente-se perto de alguém e leia. Sem gravar, sem postar, sem entregar à máquina o que é seu.
 
-Na página, um plano de ensaio em quatro semanas, algumas dicas, o link para o texto integral e, para quem preferir outro caminho, mais seis textos de Natal em domínio público, de Machado de Assis a Olavo Bilac.
+A página traz um plano de ensaio em quatro semanas, pequenos truques de leitura e, para quem preferir outro caminho, seis textos natalinos em domínio público, de Machado de Assis a Olavo Bilac.
 
 https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/
 
@@ -34,11 +34,13 @@ https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/
 
 ## LinkedIn, versão com ponto de vista (recomendada)
 
-A máquina já lê qualquer texto, com o timbre que você escolher, sem tropeçar e sem respirar. Só não sabe para quem está lendo.
+A máquina lê qualquer texto, com o timbre que você escolher, sem tropeçar nem tomar fôlego. Só não sabe para quem está lendo.
 
-Por isso o hobby de dezembro é ler em voz alta para uma pessoa. Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles: numa noite de Natal, alguém atravessa um rio numa barca tosca, querendo ficar em paz, e divide a travessia com um velho bêbado e uma jovem mãe que leva o filho doente ao médico.
+Ler para alguém é outra coisa: é perceber quando quem ouve se inclina, quando se distrai, quando a frase pede silêncio. O Habemos Hobby nasceu como contraponto ao uso da inteligência artificial, e o convite de dezembro é justamente esse.
 
-É um conto feito de silêncio e de poucas falas, ótimo para aprender que ler alto não é ler forte. O plano: duas semanas de ensaio, uma de leitura de ponta a ponta, e até a véspera de Natal a leitura para alguém. Sem gravação e sem postagem. Quem preferir outro texto encontra na página "Missa do Galo", de Machado de Assis, além de Virgílio Várzea, Mário de Andrade e Olavo Bilac.
+Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles. Numa noite de Natal, uma barca tosca atravessa um rio, iluminada por uma lanterna de luz vacilante. A bordo, quem narra, um velho bêbado adormecido num banco e uma jovem mãe com o filho doente no colo. As falas são poucas, e cada uma pesa. Um conto feito para aprender que ler alto não é ler forte.
+
+O plano: duas semanas de ensaio, uma de leitura de ponta a ponta e, até a véspera de Natal, a leitura para alguém. Quem preferir outro texto encontra na página "Missa do Galo", de Machado de Assis, e mais cinco contos e poemas natalinos.
 
 https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/
 
@@ -48,9 +50,9 @@ https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/
 
 ## LinkedIn, versão para os editores repostarem (primeira pessoa)
 
-Publicamos o hobby de dezembro do Habemos Hobby: ensaiar "Natal na barca", de Lygia Fagundes Telles, e ler o conto em voz alta para alguém até a véspera de Natal.
+Dezembro fecha o ano do Habemos Hobby com um convite delicado: ensaiar "Natal na barca", de Lygia Fagundes Telles, e lê-lo em voz alta para alguém até a véspera de Natal.
 
-A proposta fecha o ano da série, um hobby por mês para resguardar o lado que a máquina não alcança. Depois de olhar, modelar, cozinhar, esperar, escrever à mão e cantar, dezembro pede a voz a serviço do texto de outra pessoa. A página traz o plano de ensaio, o link para o texto integral e outros textos de Natal para quem quiser trocar.
+Desde junho, a série propõe um hobby por mês como contraponto ao uso da inteligência artificial, para cultivar o que a máquina não alcança: olhar, modelar, cozinhar, esperar, escrever à mão, cantar. Agora, o pedido é emprestar a voz ao texto de outra pessoa. Na página, o plano de ensaio, o link para o conto na íntegra e outras leituras de Natal.
 
 Projeto de Adriana Aneli: https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/
 
@@ -58,11 +60,11 @@ Projeto de Adriana Aneli: https://crocodrila.netlify.app/hobbies/2026-12-natal-n
 
 ## Instagram e WhatsApp (curto)
 
-Dezembro no Habemos Hobby: ler um conto em voz alta para alguém.
+Dezembro no Habemos Hobby, a série que faz contraponto ao uso da inteligência artificial: ler um conto em voz alta para alguém.
 
-Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles, que se passa numa noite de Natal. Ensaie ao longo do mês e leia para uma pessoa até a noite de 24. Sem tela, sem gravar.
+Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles, uma travessia de rio numa noite de Natal. Ensaie ao longo do mês e, na noite de 24, leia para quem estiver com você. Sem tela, sem gravação.
 
-Plano de ensaio, texto integral e outras opções de Natal: https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/
+Plano de ensaio, conto na íntegra e outras leituras natalinas: https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/
 
 ---
 
@@ -70,7 +72,7 @@ Plano de ensaio, texto integral e outras opções de Natal: https://crocodrila.n
 
 Sugestão de caixa no fim da próxima edição, depois do "No radar da próxima semana".
 
-**Habemos Hobby de dezembro.** Depois de olhar, modelar, cozinhar, esperar, escrever à mão e cantar, o convite do mês é ler em voz alta para alguém. Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles, que se passa numa noite de Natal; a página traz outros textos natalinos, em domínio público, para quem preferir. Ensaio ao longo do mês e a leitura até a noite de 24. [Ver o hobby](https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/)
+**Habemos Hobby de dezembro.** A série nasceu como contraponto ao uso da inteligência artificial: um hobby por mês que nenhuma máquina faz por você. Depois de olhar, modelar, cozinhar, esperar, escrever à mão e cantar, o ano termina com um convite: ler em voz alta para alguém. Nossa sugestão é "Natal na barca", de Lygia Fagundes Telles, uma travessia de rio numa noite de Natal, na íntegra no site da Academia Brasileira de Letras. Ensaie ao longo do mês e reserve a leitura para a noite de 24. Para quem preferir, a página traz outras leituras natalinas, em domínio público. [Ver o hobby](https://crocodrila.netlify.app/hobbies/2026-12-natal-na-barca/)
 
 ---
 
