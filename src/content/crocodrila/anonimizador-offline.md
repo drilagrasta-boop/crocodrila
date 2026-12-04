@@ -26,7 +26,7 @@ internet e sem gastar token**.
 - **Instituições ficam** — tribunais, órgãos, empresas, cidades, leis e datas continuam
   legíveis, pra peça não virar sopa de iniciais.
 - **Sigilo total, quando o texto vai sair da máquina** — uma opção a mais tarja também o
-  número do processo e as datas de nascimento.
+  número do processo. As datas ficam, porque servem à contagem de prazo.
 
 ## Como ele acha os nomes
 
@@ -59,11 +59,25 @@ O anonimizador vem no mesmo pacote do [Conversor PDF → TXT](/crocodrila/conver
 para Windows, com atalhos na Área de Trabalho: você arrasta o arquivo para a janela e
 pronto. O código foi escrito pela Crocodrila, a partir da ideia do Sistema Marmelstein.
 
-- [**Baixar o kit** (conversor-anonimizador-offline.zip, 16 MB)](/crocodrila/conversor-pdf-txt/conversor-anonimizador-offline.zip)
+- [**Baixar o kit** (conversor-anonimizador-offline.zip, 17 MB)](/crocodrila/conversor-pdf-txt/conversor-anonimizador-offline.zip)
 
-**Versão atualizada em 26 de novembro de 2026.** A anterior podia ficar horas parada, sem
-terminar, quando o documento trazia a palavra "CPF" seguida de um campo em branco. Se a
-janela do anonimizador travou com você, baixe o kit de novo e rode o instalador outra vez.
+**Versão atualizada em 4 de dezembro de 2026.** Três correções no anonimizador:
+
+- **RG escrito sem a pontuação usual** (número corrido, dígitos separados por espaço, letra
+  trocada pelo OCR) agora é tarjado.
+- **Sobrenome que também é nome de cidade** (Franca, Assis, Lins) deixou de escapar quando
+  vem junto de um nome já detectado.
+- **Datas ficam no texto.** Datas que eram confundidas com telefone deixam de ser tarjadas, e o
+  sigilo total passa a tarjar só o número do processo.
+
+Se você anonimizou com a versão anterior documentos com RG ou sobrenome de cidade, vale
+conferir o mapa ou anonimizar de novo. Esta versão também traz a correção de 26 de novembro,
+para a janela que ficava horas parada quando o documento trazia "CPF" seguido de um campo
+em branco. Para atualizar, baixe o kit de novo e rode o instalador outra vez.
+
+**Usa o e-SAJ Conecta?** O texto que ele gera vem em `.md`. Pode arrastar o arquivo direto
+para o atalho de anonimizar, sem renomear. Só ao arrastar a pasta inteira é preciso trocar
+antes a extensão para `.txt`, porque na pasta o anonimizador procura apenas arquivos `.txt`.
 
 Extraia o ZIP e siga o `COMECE-AQUI.txt`. A instalação usa a internet uma vez; depois,
 tudo roda offline.
