@@ -19,7 +19,7 @@ Saiu a AutonomIA nº 2, a resenha crítica das quartas: "Quem responde?".
 
 *Uma foto na parede.* Um porteiro negro respondeu indevidamente a 62 ações penais. Sua foto estava numa delegacia do Rio, e ninguém explica por quê. Não há máquina nesta história, mas ela mostra o que a máquina pode herdar.
 
-*O segredo da criptografia.* Anthropic e OpenAI acharam falhas em parte da criptografia que protege a internet e mantêm os detalhes em segredo.
+*O segredo da criptografia.* Anthropic e OpenAI acharam falhas em parte da criptografia que protege a internet e mantêm os detalhes em segredo. A Anthropic passou a proibir o uso do Claude para criar novos meios de quebrar esse tipo de proteção.
 
 *Quem responde pela máquina.* Nos Estados Unidos, a falha da IA, sozinha, não é crime. Na Califórnia, um projeto atribui o ato da IA, em ações civis, à empresa que a criou.
 
@@ -47,7 +47,7 @@ Não há máquina nesta história. Mas é o que se teme dela: tomar a repetiçã
 
 A pergunta atravessa a AutonomIA nº 2, que saiu hoje:
 
-- Anthropic e OpenAI acharam falhas em parte da criptografia que protege a internet e mantêm os detalhes em segredo.
+- Anthropic e OpenAI acharam falhas em parte da criptografia que protege a internet e mantêm os detalhes em segredo. A Anthropic passou a proibir o uso do Claude para criar novos meios de quebrar esse tipo de proteção.
 - Nos Estados Unidos, uma orientação federal diz que a conduta inesperada da IA, sozinha, não gera responsabilidade penal. Na Califórnia, um projeto atribui o ato, em ações civis, à empresa que a desenvolveu.
 - A Europa proíbe a IA que despe pessoas, mas o adolescente que faz isso com a colega pode ficar fora da regra.
 - A Câmara dos Deputados aprova regras para as grandes plataformas digitais e torna mais difícil aplicá-las. Falta o Senado.
@@ -99,7 +99,7 @@ Esta semana, uma pergunta se repetiu: quem responde?
 
 Paulo Alberto, porteiro, negro, respondeu indevidamente a 62 ações penais. Sua foto estava na parede de uma delegacia do Rio de Janeiro, e ninguém explica por quê. Não há máquina nesta história, mas ela mostra o que a máquina pode herdar. É a nota que fecha a edição. Se você só tiver tempo para uma, leia essa.
 
-Anthropic e OpenAI acharam falhas em parte da criptografia que protege a internet. Não revelam como nem exatamente quando, e dizem ter consultado o governo americano sobre o que contar ao público.
+Anthropic e OpenAI acharam falhas em parte da criptografia que protege a internet. Não revelam como nem exatamente quando, e dizem ter consultado o governo americano sobre o que contar ao público. A Anthropic passou a proibir o uso do Claude para criar novos meios de quebrar esse tipo de proteção.
 
 Nos Estados Unidos, uma orientação federal diz que a conduta inesperada da IA, sozinha, não gera responsabilidade penal. Na Califórnia, um projeto atribui o ato da IA, em ações civis, à empresa que a desenvolveu.
 

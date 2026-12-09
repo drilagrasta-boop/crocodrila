@@ -27,13 +27,24 @@ antes da redação e o entrega a cada redator e conferente.
    editora pedir, e então pelo título, nunca transcrevendo versos.
 8. **Contraponto termina na sua própria imagem**, ligado ao título da edição, sem pergunta.
 9. **Aviso de uso de IA na abertura** quando a Anthropic aparece em notas: a resenha é feita com
-   auxílio do Claude, e esses trechos pedem leitura mais dura (decisão do nº 1).
+   auxílio do Claude, e esses trechos pedem leitura mais dura (decisão do nº 1). Desde o nº 2:
+   aviso sutil, numa frase, só na abertura; não repetir nas notas.
+9a. **Leitura sóbria** (nº 2): clara, didática e perspicaz, sem tom de quem ensina, sem receita
+   e sem julgar ninguém. A ironia dispensa reforço: não explicá-la nem sublinhá-la.
+9b. **Sem palavra repetida na mesma frase ou no mesmo trecho** (no nº 2: "mãos", "números",
+   "em... em") e **sem pronome ambíguo** ("quebrá-la" depois de "internet" e "criptografia").
+9c. **Chamadas do quadro "Nesta edição" diretas e elegantes**, dizendo qual órgão e de onde
+   ("a Câmara dos Deputados", "a Comissão Europeia").
+9d. **Abertura até 150 palavras.** Não repetir em toda edição a explicação de que o fato vem
+   separado da leitura. "Tradução nossa" sai das notas e vira nota única ao fim da edição.
 
 ## Pauta
 
-10. **Sugestões do grupo IDEIA entram** quando a editora indica; fato de antes da janela entra
+10. **A pauta não fica presa aos debates do grupo IDEIA** (decisão do nº 2): as sugestões são
+    uma entrada entre outras, e a Parada 1 mostra quais notas vieram de fora delas. **Sugestões
+    do IDEIA entram** quando a editora indica; fato de antes da janela entra
     com a data dita na frase, sem fingir novidade. O agradecimento ao IDEIA fica só no rodapé;
-    não há rubrica própria.
+    não há rubrica própria. O agradecimento é fixo (`AGRADECIMENTO_AUTONOMIA` em `src/lib/autonomia.mjs`).
 11. **Tamanho:** o desenho previa 8 a 12 notas e ~2 mil palavras; o nº 1 saiu com 13 notas e
     ~5,4 mil, por decisão da editora. Antes de acrescentar, propor o que sai.
 12. **Contraponto com voz de quem é afetado.** Antes de declarar que "as fontes não trazem fala
@@ -65,3 +76,9 @@ antes da redação e o entrega a cada redator e conferente.
     página. Não usar `astro dev` para a prévia: no Windows ele perde o cache depois de salvar o
     arquivo, e reinícios deixam processos órfãos disputando a mesma pasta `.astro`.
 19. **Encerrar os servidores** que a sessão abriu ao terminar.
+20. **Fechamento no dia da saída** (nº 2): o que depende do relógio vai com marcador
+    `[A CONFERIR NO FECHAMENTO: ...]` e se resolve de manhã, antes do aval. Se o dado ainda não
+    existe (texto oficial não publicado, relatório não entregue), a frase diz isso com a hora
+    ("Até a manhã de 9 de dezembro, a ONU não havia publicado o texto oficial").
+21. **Publicar a partir de `origin/main`** numa cópia de trabalho limpa (`git worktree add`),
+    copiando só os arquivos da edição; nunca rebase, `reset --hard` nem push forçado.

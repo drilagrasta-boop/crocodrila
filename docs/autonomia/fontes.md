@@ -291,3 +291,18 @@ abre no navegador; para saber se houve parecer ou voto, ver "Histórico de Parec
 Substitutivos e Votos" (PL 2338: `idProposicao=2487262`).
 Para votações da Câmara, a API de dados abertos (`dadosabertos.camara.leg.br/api/v2/eventos/<id>/pauta`) responde sem bloqueio.
 Para manifestações de órgãos americanos, ler o comunicado oficial (comissões da House) antes da imprensa.
+
+## Registro do nº 2 (09/12/2026)
+
+| Site | O que acontece | Caminho |
+|---|---|---|
+| Axios | HTTP 403 para robô; no navegador da editora, verificação anti-robô que não se resolve sozinha | pedir à editora que cole o texto |
+| Politico | HTTP 403 para robô | abre no navegador da editora |
+| Nature (resumo) e arXiv (versão HTML) | não abriram pela leitura automática | navegador da editora; do arXiv, o PDF abre |
+| ONU, texto de resoluções (`documents.un.org`, `docs.un.org`) | o texto sai dias depois da votação; antes disso, página de erro | `press.un.org` (comunicado do dia, com votos e resumo); a lista de resoluções do ano também atrasa |
+| SEC (EDGAR) | abre no navegador; para checagem automática, `data.sec.gov/submissions/CIK<10 dígitos>.json` responde com identificação genérica | o pedido de prorrogação (NT 10-Q) dá 5 dias corridos depois do prazo, sem escrever a data |
+| Cotações | Nasdaq não respondeu | StockAnalysis e Yahoo Finance (`/history/`), as duas no navegador; registrar se houve dividendo (fechamento nominal × ajustado) |
+| Câmara, situação de projeto | a ficha abre no navegador | API `dadosabertos.camara.leg.br/api/v2/proposicoes/<id>` (campo `statusProposicao`) responde sem bloqueio; a descrição pode diferir da ficha ("Aguardando Encaminhamento" × "Aguardando Autógrafos"): citar a ficha |
+| RMIT (Sans AI) | o texto do aviso fica numa seção recolhida | navegador; ler a seção "Accessibility notice" |
+| Anthropic, mudanças de regra | não saem em `anthropic.com/news` | registro de mudanças em `claude.com/changelog/<assunto>` (achado pelo link em The Hacker News) |
+| Comissão Europeia, agenda indicativa | o link `documents-register/api/files/preview/` baixa um PDF | pedir aval antes de baixar; notícias secundárias (Remote Work Europe) descrevem a lista com data |
