@@ -17,8 +17,6 @@ Imagem: nesta mesma pasta, `autonomia-002.png` (1080x1080, Instagram, WhatsApp e
 
 Saiu a AutonomIA nº 2, a resenha crítica das quartas: "Quem responde?".
 
-*Uma foto na parede.* Um porteiro negro respondeu indevidamente a 62 ações penais. Sua foto estava numa delegacia do Rio, e ninguém explica por quê. Não há máquina nesta história, mas ela mostra o que a máquina pode herdar.
-
 *O segredo da criptografia.* Anthropic e OpenAI acharam falhas em parte da criptografia que protege a internet e mantêm os detalhes em segredo. A Anthropic passou a proibir o uso do Claude para criar novos meios de quebrar esse tipo de proteção.
 
 *Quem responde pela máquina.* Nos Estados Unidos, a falha da IA, sozinha, não é crime. Na Califórnia, um projeto atribui o ato da IA, em ações civis, à empresa que a criou.
@@ -29,10 +27,13 @@ Saiu a AutonomIA nº 2, a resenha crítica das quartas: "Quem responde?".
 
 *No Papo Amarelo:* a Câmara dos Deputados aprova regras para as grandes plataformas e torna mais difícil aplicá-las.
 
-*E tem mais:* os dez princípios do rei Charles, o data center que moradores de Joanesburgo tentam barrar, o cérebro do empregado e a letra que barra robôs e também leitores cegos.
+*Uma foto na parede.* Um porteiro negro respondeu indevidamente a 62 ações penais. Sua foto estava numa delegacia do Rio, e ninguém explica por quê. Não há máquina nesta história, mas ela mostra o que a máquina pode herdar.
+
+*E ainda:* os dez princípios do rei Charles, o data center que moradores de Joanesburgo tentam barrar, o cérebro do empregado e a letra que barra robôs e também leitores cegos.
 
 https://crocodrila.netlify.app/autonomia/2026-12-09-autonomia-002/
 
+Boa leitura!
 Adriana Aneli
 
 ---
