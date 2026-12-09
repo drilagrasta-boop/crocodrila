@@ -41,7 +41,7 @@ Isso não significa que sempre vai acontecer, nem que todos os professores ajam 
 
 As ferramentas de inteligência artificial voltadas para a gestão pública representam um divisor de águas em um setor que, historicamente, não tem uma relação próxima com a tecnologia.
 
-Uma ferramenta bem planejada, desenvolvida e treinada pode oferecer ao vereador e às equipes recursos importantes, como produtividade, organização, armazenamento e segurança de dados, além de colaborar na preservação da memória do mandato em ambientes digitais.
+Uma ferramenta bem planejada, desenvolvida e treinada pode oferecer ao vereador e às respectivas equipes recursos importantes, como produtividade, organização, armazenamento e segurança de dados, além de colaborar na preservação da memória do mandato em ambientes digitais.
 
 Nas pesquisas e conversas que realizo com vereadores, percebo que muito da memória do mandato ainda está em redes sociais, papéis ou planilhas, o que representa um risco enorme: basta perder um acesso ou um computador para que anos de trabalho desapareçam.
 
