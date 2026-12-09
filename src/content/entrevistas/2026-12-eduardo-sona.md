@@ -37,7 +37,7 @@ Considero importante que exista uma avaliação humana do material produzido pel
 
 Isso não significa que sempre vai acontecer, nem que todos os professores ajam assim, mas é um ponto a ser considerado. O ideal é que esse processo seja guiado por critérios claros, transparentes e fundamentados pedagogicamente.
 
-**3. Do professor ao vereador: [*Inteligência Artificial na Gestão Pública*](https://bio.uiclap.com/edusona) pergunta se “nossos políticos estão realmente preparados”. Ao mesmo tempo, o [LexGov](https://lexgov.com.br/), da sua empresa, ajuda vereadores e suas equipes a redigir proposituras, discursos e ofícios. Até que ponto uma ferramenta assim é capaz de preparar um político, da eleição ao exercício do mandato?**
+**3. Do professor ao vereador. No seu livro [*Inteligência Artificial na Gestão Pública*](https://bio.uiclap.com/edusona), a pergunta já está na chamada: “nossos políticos estão realmente preparados?”. Ao mesmo tempo, o [LexGov](https://lexgov.com.br/), da sua empresa, ajuda vereadores e suas equipes a redigir proposituras, discursos e ofícios. Até que ponto uma ferramenta assim é capaz de preparar um político, da eleição ao exercício do mandato?**
 
 As ferramentas de inteligência artificial voltadas para a gestão pública representam um divisor de águas em um setor que, historicamente, não tem uma relação próxima com a tecnologia.
 
