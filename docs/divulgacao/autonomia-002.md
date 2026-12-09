@@ -9,6 +9,8 @@ Este arquivo fica em `docs/`, fora de `public/`, e não vai para o site.
 
 Dica: o LinkedIn tende a reduzir o alcance de posts com link no corpo. Se preferir, tire a linha do link, publique e cole o endereço no primeiro comentário.
 
+Selo para o e-mail: `autonomia-002-selo.png` (600x600), publicado também em `public/divulgacao/`, gerado por `node scripts/gerar-selo-autonomia.mjs 2 <saída> 600`.
+
 Imagem: nesta mesma pasta, `autonomia-002.png` (1080x1080, Instagram, WhatsApp e afins) e `autonomia-002-linkedin.png` (1200x627, LinkedIn).
 
 ---
@@ -75,9 +77,17 @@ https://crocodrila.netlify.app/autonomia/2026-12-09-autonomia-002/
 
 ---
 
-## Instagram (curto)
+## Instagram
 
 Um porteiro negro, uma foto na parede da delegacia e 62 ações penais. Quem responde?
+
+Paulo Alberto da Silva Costa nunca tinha passado pela polícia. Uma foto 3x4 dele, tirada de uma rede social, foi parar no mural de suspeitos de uma delegacia em Belford Roxo, no Rio de Janeiro. Vítimas de crimes olhavam a imagem e apontavam aquele homem como autor.
+
+Ele respondeu indevidamente a 62 ações penais e foi preso em 2020. Num interrogatório, o juiz quis saber como podia se dizer inocente diante de tantos processos. "Isso é o que eu gostaria de saber, doutor", disse o porteiro, segundo o Instituto de Defesa do Direito de Defesa.
+
+A irmã pediu ajuda ao instituto, que analisou caso por caso. O Superior Tribunal de Justiça mandou soltá-lo em 2023, e a última absolvição só veio em 19 de novembro deste ano. Ninguém explica como a foto foi parar na parede. Para a Defensoria Pública, o nome disso é racismo institucional.
+
+Não há máquina nesta história. Mas é o que se teme dela: tomar a repetição por prova.
 
 Na AutonomIA nº 2, também: as falhas de criptografia que duas empresas de IA mantêm em segredo, a lei europeia contra a IA que despe pessoas, a linguagem entre máquinas que preocupa a Microsoft e a letra que barra robôs e leitores cegos.
 
@@ -95,6 +105,8 @@ Link na bio: crocodrila.netlify.app/autonomia
 **Pré-cabeçalho (preview text):** Um porteiro e 62 ações penais, o segredo da criptografia e as regras para as plataformas.
 
 **Corpo:**
+
+![Selo da AutonomIA nº 2: a Crocodrila lendo o jornal](https://crocodrila.netlify.app/divulgacao/autonomia-002-selo.png)
 
 Esta semana, uma pergunta se repetiu: quem responde?
 
