@@ -98,7 +98,7 @@ Quem se preparar terá novas oportunidades. Quem ignorar essa transformação po
 <figcaption><a href="https://www.linkedin.com/in/edusona/" target="_blank" rel="noopener">Eduardo Sona</a>.</figcaption>
 </figure>
 
-**7. Hoje você se apresenta como jornalista e especialista em inteligência artificial, um ofício que mal saía dos laboratórios quando começou na profissão. Ao fazer da IA o próprio trabalho, o que do jornalismo serviu, e o que teve de aprender do zero?**
+**7. Hoje você se apresenta como jornalista e especialista em inteligência artificial, um ofício que mal saía dos laboratórios quando começou na profissão. Ao fazer da IA o próprio trabalho, o que do jornalismo aproveitou, e o que teve de aprender do zero?**
 
 Para mim, o jornalismo foi fundamental para trabalhar com inteligência artificial. Como jornalista, desenvolvi a capacidade de contar uma história com começo, meio e fim. Essa habilidade faz com que minha comunicação com as IAs seja mais fluida e orgânica.
 
