@@ -128,7 +128,7 @@ O caminho é utilizar o modelo de inteligência artificial dentro de uma soluç�
 
 > Sem direcionamento, a empresa pode acabar criando uma ferramenta de dispersão, em vez de produtividade.
 
-**9. Entre os seus livros, um trata de outro assunto: [*A Esperança*](https://bio.uiclap.com/edusona), cuja apresentação começa dizendo que “o mundo e a sociedade estão muito doentes”. Pode contar de onde veio esse livro e se, nesse diagnóstico, a inteligência artificial entra como remédio ou como sintoma?**
+**9. Entre os seus livros, [*A Esperança*](https://bio.uiclap.com/edusona) trata de assunto diverso, e a apresentação começa dizendo que “o mundo e a sociedade estão muito doentes”. Pode contar de onde veio esse livro e se, nesse diagnóstico, a inteligência artificial entra como remédio ou como sintoma?**
 
 O livro *A Esperança* surgiu a partir das viagens que realizei e também de artigos que escrevia na época em que trabalhava com palestras motivacionais.
 
