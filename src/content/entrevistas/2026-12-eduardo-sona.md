@@ -1,6 +1,6 @@
 ---
 convidado: "Eduardo Sona"
-papel: "Jornalista à frente da IAExpertise · autor de livros sobre inteligência artificial na escola e na gestão pública"
+papel: "Jornalista e arquiteto de soluções de IA à frente da IAExpertise · autor de livros sobre inteligência artificial na escola e na gestão pública"
 titulo: "Complemento ou substituto"
 data: 2026-12-09
 resumo: "Sobre professores e vereadores diante da máquina, a IA como ofício e o que continua sendo humano."
