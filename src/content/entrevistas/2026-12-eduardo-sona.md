@@ -21,7 +21,7 @@ rascunho: false
 <figcaption><a href="https://www.linkedin.com/in/edusona/" target="_blank" rel="noopener">Eduardo Sona</a>.</figcaption>
 </figure>
 
-**1. Muitos alunos já usam IA fora da escola, enquanto falta aos professores a formação que o governo deveria priorizar: é o contraste do [artigo sobre a IA nas escolas paulistas](https://horacampinas.com.br/artigo-o-uso-da-inteligencia-artificial-nas-escolas-de-sao-paulo-uma-analise-critica-por-eduardo-sona/) que publicou no Hora Campinas em abril de 2024. Pode desenvolver esse ponto de vista: que preparo o professor precisa ter para usar a ferramenta com responsabilidade, sem comprometer o desenvolvimento de quem está em formação?**
+**1. Muitos alunos já usam IA fora da escola, enquanto falta aos professores a formação que o governo deveria priorizar: é o contraste do [artigo sobre a IA nas escolas paulistas](https://horacampinas.com.br/artigo-o-uso-da-inteligencia-artificial-nas-escolas-de-sao-paulo-uma-analise-critica-por-eduardo-sona/) que publicou no Hora Campinas em abril de 2024. Qual preparo o professor precisa ter para usar a ferramenta com responsabilidade, sem comprometer o desenvolvimento de quem está em formação?**
 
 Na minha visão, em primeiro lugar, o professor precisa rever alguns conceitos da sua formação para usar a inteligência artificial com responsabilidade. Entre eles, é fundamental abandonar a ideia de que a IA será uma concorrente que vai roubar seu espaço ou assumir o protagonismo do ensino.
 
