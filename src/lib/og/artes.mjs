@@ -250,6 +250,28 @@ export const ARTES_ENSAIO = {
       <polyline points="86,72 90,76 86,80" stroke-linejoin="round"/>
     </g>
   </svg>`,
+  // "Inteligência Artificial e Direitos Humanos: a trilogia..." (Adriana Aneli):
+  // três volumes na estante, e a pessoa, em dourado, no volume do meio.
+  'tres-cadernos': `<svg width="200" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <line x1="16" y1="136" x2="184" y2="136" stroke="#1d2b24" stroke-width="2.4" stroke-linecap="round"/>
+    <g stroke="#1d2b24" stroke-width="2.4" stroke-linejoin="round">
+      <rect x="30" y="42" width="40" height="94" rx="3" fill="#3c5a45"/>
+      <rect x="76" y="24" width="48" height="112" rx="3" fill="#fffdf6"/>
+      <rect x="130" y="42" width="40" height="94" rx="3" fill="#9c4a2e"/>
+    </g>
+    <g stroke="#f2e9d2" stroke-width="2.4" stroke-linecap="round">
+      <line x1="38" y1="56" x2="62" y2="56"/>
+      <line x1="38" y1="122" x2="62" y2="122"/>
+      <line x1="138" y1="56" x2="162" y2="56"/>
+      <line x1="138" y1="122" x2="162" y2="122"/>
+    </g>
+    <g stroke="#3c5a45" stroke-width="2.4" stroke-linecap="round">
+      <line x1="86" y1="38" x2="114" y2="38"/>
+      <line x1="86" y1="122" x2="114" y2="122"/>
+    </g>
+    <circle cx="100" cy="66" r="9" fill="#c49a3a" stroke="#1d2b24" stroke-width="2"/>
+    <path d="M84,104 q0,-22 16,-22 q16,0 16,22 Z" fill="#c49a3a" stroke="#1d2b24" stroke-width="2" stroke-linejoin="round"/>
+  </svg>`,
 };
 
 export const ARTES_HOBBY = {
