@@ -24,6 +24,8 @@ Por que guardar esses textos em um site como o nosso? Porque quem fala de IA tod
 
 O tempo só aumentou o interesse da leitura. Os artigos flagram a Europa às vésperas de concluir suas regras, e muita coisa andou desde então. O regulamento que ali se anunciava virou o Regulamento (UE) 2024/1689 e, em julho de 2026, já passou por uma revisão, que adiou as exigências para sistemas de alto risco: para dezembro de 2027 ou agosto de 2028, conforme o tipo de sistema. A convenção do Conselho da Europa, então em negociação, foi adotada em 2024 e aprovada pela União Europeia em 2026. Voltar ao ponto de partida ajuda a medir o que avançou, o que ficou para depois e, sobretudo, que direitos se queria proteger quando tudo começou.
 
+O verbete nasceu com objetivos didáticos, voltado ao Ensino Secundário (o nosso Ensino Médio), no projeto Dignipédia Global, liderado pelo Centro de Estudos Globais da Universidade Aberta de Portugal.
+
 [**Leia a trilogia completa no 7MARGENS →**](https://setemargens.com/author/manuel-david-masseno/)
 
 **Manuel David Masseno nas redes:** [LinkedIn](https://www.linkedin.com/in/masseno/) · [Instagram](https://www.instagram.com/mdmasseno/) · [Facebook](https://www.facebook.com/mdmasseno/)
