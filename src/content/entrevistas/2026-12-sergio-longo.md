@@ -1,6 +1,6 @@
 ---
 convidado: "Sérgio Longo"
-papel: "Advogado no Recife · superintendente e encarregado de dados na Secretaria de Desenvolvimento Econômico de Pernambuco · presidente da Comissão de Direito Digital do Instituto dos Advogados de Pernambuco"
+papel: "Advogado no Recife · superintendente e encarregado de dados na Secretaria de Desenvolvimento Econômico do Estado · presidente da Comissão de Direito Digital do Instituto dos Advogados de Pernambuco"
 titulo: "Conferir também é advogar"
 data: 2026-12-17
 resumo: "Sobre o que entregar à máquina, o que conferir depois dela e o que continua sendo de quem assina."
