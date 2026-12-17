@@ -38,6 +38,14 @@ antes da redação e o entrega a cada redator e conferente.
 9d. **Abertura até 150 palavras.** Não repetir em toda edição a explicação de que o fato vem
    separado da leitura. "Tradução nossa" sai das notas e vira nota única ao fim da edição.
 
+9e. **Língua estrangeira sai sempre que possível** (nº 3): citação só em português, entre aspas,
+   coberta pela nota final de tradução; nome de órgão estrangeiro vira descrição com a sigla.
+9f. **O que o rodapé do site já diz não se repete no texto** (nº 3). O aviso de uso do Claude sai
+   da abertura; esta regra prevalece sobre o item 9.
+9g. **Relato fluido** (nº 3): primeiro o fato, depois a fonte; sujeito explícito; agência de
+   notícias por extenso na primeira menção; termo próprio de um grupo explicado na mesma frase;
+   nada de "a regra" sem dizer qual; título de nota assertivo.
+
 ## Pauta
 
 10. **A pauta não fica presa aos debates do grupo IDEIA** (decisão do nº 2): as sugestões são
@@ -67,6 +75,10 @@ antes da redação e o entrega a cada redator e conferente.
     atualização no rodapé, pelo campo `atualizacao` do frontmatter. Molde: "Atualizada em 2 de
     dezembro de 2026, para acrescentar ao Contraponto o Observatório Goiano das Comunidades
     Quilombolas." A nota diz a data e o que mudou, sem repetir o conteúdo.
+17a. **Atualização ressaltada** (decisão de 17/12/2026, no nº 3): se um fato novo muda a edição
+    publicada, o aviso com a data aparece também no topo, antes da abertura, no início de cada nota
+    alterada e no destaque do quadro "Nesta edição". Rever ainda resumo, abertura, Contraponto e
+    Memória, e preparar mensagem breve para os grupos.
 
 ## Produção (técnico)
 

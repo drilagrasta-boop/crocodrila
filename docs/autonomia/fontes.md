@@ -306,3 +306,13 @@ Para manifestações de órgãos americanos, ler o comunicado oficial (comissõe
 | RMIT (Sans AI) | o texto do aviso fica numa seção recolhida | navegador; ler a seção "Accessibility notice" |
 | Anthropic, mudanças de regra | não saem em `anthropic.com/news` | registro de mudanças em `claude.com/changelog/<assunto>` (achado pelo link em The Hacker News) |
 | Comissão Europeia, agenda indicativa | o link `documents-register/api/files/preview/` baixa um PDF | pedir aval antes de baixar; notícias secundárias (Remote Work Europe) descrevem a lista com data |
+
+## Registro do nº 3 (16 e 17/12/2026)
+
+| Site | O que acontece | Caminho |
+|---|---|---|
+| Folha, C-Level (`c-level.folha.uol.com.br`) | a leitura automática recusa | navegador da editora; conferir no documento oficial o que a matéria diz de projeto de lei |
+| Câmara, parecer de Plenário | aparece na API antes da imprensa, com hora de entrega | `/proposicoes/<id>/tramitacoes?dataInicio=AAAA-MM-DD` traz o link do PDF (`codteor`); pode haver mais de uma versão no mesmo dia: usar a última |
+| Câmara, requerimento de urgência | tem ficha e placar próprios | `/proposicoes/<id do REQ>/tramitacoes` |
+| Planalto, texto de lei recém-publicada | não respondeu à leitura automática | `normas.leg.br` (texto integral); a ficha da Câmara indica a página do Diário Oficial |
+| Mobile Time e Teletime | abrem sem bloqueio | leitura automática |
