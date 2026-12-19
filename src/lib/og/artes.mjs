@@ -142,6 +142,127 @@ export const ARTE_VIGESIMA = wrap(`${CHAPEU_FESTA}
   </g>
 `);
 
+// Comemorativa da trigésima edição (19/12/2026): a jacaré DE PÉ, de férias na praia,
+// com prancha de surf, calção vermelho de bolinhas brancas, óculos escuros e drinque
+// de guarda-chuvinha. Mesmo corpo da halterofilista, no traço e nas cores do mascote;
+// o mar e a areia ficam recortados num círculo para assentar no selo redondo.
+// Arte quadrada (240x240): quem a usa precisa reservar altura igual à largura.
+export const ARTE_TRIGESIMA = `<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="surf-calcao">
+      <path d="M75,134 Q100,128 125,134 L128,162 L121,174 L103,174 L100,163 L97,174 L79,174 L72,162 Z"/>
+    </clipPath>
+    <clipPath id="surf-cena"><circle cx="120" cy="112" r="116"/></clipPath>
+  </defs>
+  <!-- sol -->
+  <g>
+    <g stroke="#c49a3a" stroke-width="2.6" stroke-linecap="round">
+      <line x1="212" y1="6" x2="212" y2="0"/><line x1="230" y1="14" x2="235" y2="10"/>
+      <line x1="236" y1="32" x2="242" y2="32"/><line x1="194" y1="14" x2="189" y2="10"/>
+      <line x1="230" y1="50" x2="235" y2="54"/>
+    </g>
+    <circle cx="212" cy="32" r="16" fill="#c49a3a" stroke="#1d2b24" stroke-width="2"/>
+    <path d="M203,26 a11,11 0 0 1 7,-5" stroke="#f2e9d2" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  </g>
+  <!-- gaivotas -->
+  <g stroke="#1d2b24" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84,14 q5,-5 10,0 q5,-5 10,0"/>
+    <path d="M112,28 q3.5,-3.5 7,0 q3.5,-3.5 7,0"/>
+  </g>
+  <g clip-path="url(#surf-cena)">
+  <!-- mar -->
+  <path d="M-18,170 q12,-8 24,0 t 24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 L240,200 L0,200 L0,170 Z" fill="#8fb0a9" stroke="#1d2b24" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#f2e9d2" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.9">
+    <path d="M18,182 q8,-5 16,0"/><path d="M60,186 q8,-5 16,0"/><path d="M178,184 q8,-5 16,0"/><path d="M210,188 q6,-4 12,0"/>
+  </g>
+  <!-- areia -->
+  <path d="M0,204 Q60,188 120,192 Q180,188 240,204 L240,240 L0,240 Z" fill="#e4d6b5" stroke="#1d2b24" stroke-width="2" stroke-linejoin="round"/>
+  <g fill="#c9b78f"><circle cx="40" cy="206" r="1.4"/><circle cx="170" cy="204" r="1.4"/><circle cx="210" cy="208" r="1.4"/><circle cx="90" cy="212" r="1.2"/></g>
+  </g>
+  <!-- prancha -->
+  <g transform="rotate(-8 46 120)">
+    <path d="M46,28 C66,56 68,170 52,208 Q46,214 40,208 C24,170 26,56 46,28 Z" fill="#9c4a2e" stroke="#1d2b24" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M46,34 C60,60 61,166 49,202" stroke="#f2e9d2" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M38,62 Q46,58 54,62 M37,72 Q46,68 55,72" stroke="#c49a3a" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  </g>
+  <g transform="translate(30 14)">
+    <!-- sombra -->
+    <ellipse cx="104" cy="197" rx="66" ry="4.5" fill="#c9b78f"/>
+    <!-- rabo -->
+    <path d="M112,140 Q150,172 192,194 Q194,200 186,202 Q140,190 106,162 Z" fill="#3c5a45"/>
+    <path d="M116,142 Q152,170 190,193" stroke="#c49a3a" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.92"/>
+    <!-- pernas -->
+    <g fill="#3c5a45">
+      <path d="M86,148 L80,190 L70,197 L94,197 L98,154 Z"/>
+      <path d="M104,154 L106,190 L98,197 L122,197 L118,148 Z"/>
+    </g>
+    <!-- braço que segura a prancha (atrás do tronco) -->
+    <polyline points="84,84 62,104 26,110" fill="none" stroke="#1d2b24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="84,84 62,104 26,110" fill="none" stroke="#3c5a45" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="22" cy="110" rx="7" ry="6" fill="#3c5a45" stroke="#1d2b24" stroke-width="1.8"/>
+    <!-- tronco -->
+    <path d="M80,76 Q70,118 86,162 L116,162 Q132,118 120,76 Q100,66 80,76 Z" fill="#3c5a45"/>
+    <g fill="#3c5a45"><circle cx="84" cy="84" r="7"/><circle cx="116" cy="84" r="7"/></g>
+    <g fill="#56785f" stroke="#1d2b24" stroke-width="1.3">
+      <rect x="90" y="92" width="9" height="12" rx="3"/><rect x="101" y="92" width="9" height="12" rx="3"/>
+      <rect x="90" y="107" width="9" height="12" rx="3"/><rect x="101" y="107" width="9" height="12" rx="3"/>
+      <rect x="90" y="122" width="9" height="9" rx="3"/><rect x="101" y="122" width="9" height="9" rx="3"/>
+    </g>
+    <!-- calção vermelho de bolinhas brancas -->
+    <path d="M75,134 Q100,128 125,134 L128,162 L121,174 L103,174 L100,163 L97,174 L79,174 L72,162 Z" fill="#c8352e"/>
+    <g clip-path="url(#surf-calcao)" fill="#fffdf6">
+      <circle cx="80" cy="142" r="2.6"/><circle cx="116" cy="140" r="2.6"/>
+      <circle cx="86" cy="151" r="2.6"/><circle cx="98" cy="150" r="2.6"/><circle cx="110" cy="151" r="2.6"/><circle cx="122" cy="150" r="2.6"/>
+      <circle cx="78" cy="160" r="2.6"/><circle cx="92" cy="160" r="2.6"/><circle cx="110" cy="161" r="2.6"/><circle cx="122" cy="161" r="2.6"/>
+      <circle cx="84" cy="169" r="2.6"/><circle cx="116" cy="169" r="2.6"/>
+    </g>
+    <path d="M75,134 Q100,128 125,134 L128,162 L121,174 L103,174 L100,163 L97,174 L79,174 L72,162 Z" fill="none" stroke="#1d2b24" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M75,138 Q100,132 125,138" stroke="#1d2b24" stroke-width="1.4" fill="none"/>
+    <g stroke="#fffdf6" stroke-width="1.6" stroke-linecap="round" fill="none"><path d="M100,136 q-6,-4 -6,1 q0,4 6,-1 q6,-4 6,1 q0,4 -6,-1"/><path d="M99,137 l-3,8 M101,137 l4,7"/></g>
+    <!-- braço do drinque -->
+    <polyline points="116,84 146,100 156,70" fill="none" stroke="#1d2b24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="116,84 146,100 156,70" fill="none" stroke="#3c5a45" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- drinque: taça, bebida, limão, canudo e guarda-chuvinha -->
+    <line x1="168" y1="14" x2="160" y2="44" stroke="#9c4a2e" stroke-width="2.2" stroke-linecap="round"/>
+    <g>
+      <line x1="150" y1="40" x2="144" y2="14" stroke="#1d2b24" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M130,18 Q143,2 158,10 Q146,12 130,18 Z" fill="#c49a3a" stroke="#1d2b24" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M137,13 L144,14 M146,9 L144,14" stroke="#9c4a2e" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <path d="M140,40 L172,40 L156,60 Z" fill="#fffdf6" stroke="#1d2b24" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M144.5,44 L167.5,44 L156,58 Z" fill="#e08a3c"/>
+    <path d="M144.5,44 L167.5,44 L163,49.5 L149,49.5 Z" fill="#c8352e" opacity="0.55"/>
+    <circle cx="171" cy="39" r="6" fill="#9fbf5a" stroke="#1d2b24" stroke-width="1.6"/>
+    <path d="M171,33 L171,45 M165,39 L177,39 M167,35 L175,43 M175,35 L167,43" stroke="#f2e9d2" stroke-width="0.9"/>
+    <line x1="156" y1="60" x2="156" y2="78" stroke="#1d2b24" stroke-width="2"/>
+    <ellipse cx="156" cy="79" rx="8" ry="2.2" fill="#fffdf6" stroke="#1d2b24" stroke-width="1.6"/>
+    <ellipse cx="156" cy="70" rx="7" ry="6" fill="#3c5a45" stroke="#1d2b24" stroke-width="1.8"/>
+    <!-- cabeça -->
+    <path d="M114,72 L114,42 L104,28 L92,38 L46,44 L42,52 L46,58 L96,62 L102,74 Z" fill="#3c5a45"/>
+    <polyline points="114,48 104,28 92,38" fill="none" stroke="#c49a3a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
+    <g fill="#f2e9d2" stroke="#1d2b24" stroke-width="0.6">
+      <path d="M50,52 L53,58 L56,52 Z"/><path d="M57,52 L60,58 L63,52 Z"/><path d="M64,52 L67,58 L70,52 Z"/>
+      <path d="M71,52 L74,58 L77,52 Z"/><path d="M78,52 L81,58 L84,52 Z"/><path d="M85,52 L88,57 L91,52 Z"/>
+    </g>
+    <path d="M45,52 Q70,54 94,51" stroke="#1d2b24" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    <path d="M94,51 q4,-1 5,-5" stroke="#1d2b24" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    <ellipse cx="49" cy="47" rx="2.4" ry="1.6" fill="#1d2b24"/>
+    <!-- óculos escuros -->
+    <g transform="translate(0 3)">
+    <line x1="106" y1="38" x2="116" y2="36" stroke="#1d2b24" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M84,35 L106,34 Q108,46 98,47 Q88,48 85,41 Z" fill="#1d2b24" stroke="#1d2b24" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M78,37 L84,36" stroke="#1d2b24" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M89,38 L93,38 M90,42 L98,37" stroke="#f2e9d2" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+    </g>
+  </g>
+  <!-- brilhos -->
+  <g fill="#c49a3a">
+    <path d="M12,40 l1.4,3.6 l3.6,1.4 l-3.6,1.4 l-1.4,3.6 l-1.4,-3.6 l-3.6,-1.4 l3.6,-1.4 Z"/>
+    <path d="M226,96 l1,2.6 l2.6,1 l-2.6,1 l-1,2.6 l-1,-2.6 l-2.6,-1 l2.6,-1 Z"/>
+    <path d="M14,140 l1,2.6 l2.6,1 l-2.6,1 l-1,2.6 l-1,-2.6 l-2.6,-1 l2.6,-1 Z"/>
+  </g>
+</svg>`;
+
 // Comemorativa da décima edição: jacaré de chapéu de festa, com bolo e vela.
 export const ARTE_ANIVERSARIO = wrap(`${CHAPEU_FESTA}
   <g>
