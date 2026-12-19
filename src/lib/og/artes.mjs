@@ -155,7 +155,7 @@ export const ARTE_TRIGESIMA = `<svg width="240" height="240" viewBox="0 0 240 24
     <clipPath id="surf-cena"><circle cx="120" cy="112" r="116"/></clipPath>
   </defs>
   <!-- sol -->
-  <g>
+  <g transform="translate(221 23) scale(0.8) translate(-212 -32)">
     <g stroke="#c49a3a" stroke-width="2.6" stroke-linecap="round">
       <line x1="212" y1="6" x2="212" y2="0"/><line x1="230" y1="14" x2="235" y2="10"/>
       <line x1="236" y1="32" x2="242" y2="32"/><line x1="194" y1="14" x2="189" y2="10"/>
@@ -179,12 +179,6 @@ export const ARTE_TRIGESIMA = `<svg width="240" height="240" viewBox="0 0 240 24
   <path d="M0,204 Q60,188 120,192 Q180,188 240,204 L240,240 L0,240 Z" fill="#e4d6b5" stroke="#1d2b24" stroke-width="2" stroke-linejoin="round"/>
   <g fill="#c9b78f"><circle cx="40" cy="206" r="1.4"/><circle cx="170" cy="204" r="1.4"/><circle cx="210" cy="208" r="1.4"/><circle cx="90" cy="212" r="1.2"/></g>
   </g>
-  <!-- prancha -->
-  <g transform="rotate(-8 46 120)">
-    <path d="M46,28 C66,56 68,170 52,208 Q46,214 40,208 C24,170 26,56 46,28 Z" fill="#9c4a2e" stroke="#1d2b24" stroke-width="2.4" stroke-linejoin="round"/>
-    <path d="M46,34 C60,60 61,166 49,202" stroke="#f2e9d2" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <path d="M38,62 Q46,58 54,62 M37,72 Q46,68 55,72" stroke="#c49a3a" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-  </g>
   <g transform="translate(30 14)">
     <!-- sombra -->
     <ellipse cx="104" cy="197" rx="66" ry="4.5" fill="#c9b78f"/>
@@ -200,6 +194,17 @@ export const ARTE_TRIGESIMA = `<svg width="240" height="240" viewBox="0 0 240 24
     <polyline points="84,84 62,104 26,110" fill="none" stroke="#1d2b24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
     <polyline points="84,84 62,104 26,110" fill="none" stroke="#3c5a45" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>
     <ellipse cx="22" cy="110" rx="7" ry="6" fill="#3c5a45" stroke="#1d2b24" stroke-width="1.8"/>
+    <!-- prancha: na frente do braço; só as pontas dos dedos aparecem na borda -->
+    <g transform="translate(-30 -14)">
+  <g transform="rotate(-8 46 120)">
+    <path d="M46,28 C66,56 68,170 52,208 Q46,214 40,208 C24,170 26,56 46,28 Z" fill="#9c4a2e" stroke="#1d2b24" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M46,34 C60,60 61,166 49,202" stroke="#f2e9d2" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M38,62 Q46,58 54,62 M37,72 Q46,68 55,72" stroke="#c49a3a" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  </g>
+    </g>
+    <g fill="#3c5a45" stroke="#1d2b24" stroke-width="1.5">
+      <ellipse cx="37" cy="103" rx="3.4" ry="2.6"/><ellipse cx="38" cy="109" rx="3.4" ry="2.6"/><ellipse cx="37.5" cy="115" rx="3.4" ry="2.6"/>
+    </g>
     <!-- tronco -->
     <path d="M80,76 Q70,118 86,162 L116,162 Q132,118 120,76 Q100,66 80,76 Z" fill="#3c5a45"/>
     <g fill="#3c5a45"><circle cx="84" cy="84" r="7"/><circle cx="116" cy="84" r="7"/></g>
@@ -220,8 +225,9 @@ export const ARTE_TRIGESIMA = `<svg width="240" height="240" viewBox="0 0 240 24
     <path d="M75,138 Q100,132 125,138" stroke="#1d2b24" stroke-width="1.4" fill="none"/>
     <g stroke="#fffdf6" stroke-width="1.6" stroke-linecap="round" fill="none"><path d="M100,136 q-6,-4 -6,1 q0,4 6,-1 q6,-4 6,1 q0,4 -6,-1"/><path d="M99,137 l-3,8 M101,137 l4,7"/></g>
     <!-- braço do drinque -->
-    <polyline points="116,84 146,100 156,70" fill="none" stroke="#1d2b24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-    <polyline points="116,84 146,100 156,70" fill="none" stroke="#3c5a45" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="116,84 146,104 152,84" fill="none" stroke="#1d2b24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="116,84 146,104 152,84" fill="none" stroke="#3c5a45" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(-4 14)">
     <!-- drinque: taça, bebida, limão, canudo e guarda-chuvinha -->
     <line x1="168" y1="14" x2="160" y2="44" stroke="#9c4a2e" stroke-width="2.2" stroke-linecap="round"/>
     <g>
@@ -237,6 +243,7 @@ export const ARTE_TRIGESIMA = `<svg width="240" height="240" viewBox="0 0 240 24
     <line x1="156" y1="60" x2="156" y2="78" stroke="#1d2b24" stroke-width="2"/>
     <ellipse cx="156" cy="79" rx="8" ry="2.2" fill="#fffdf6" stroke="#1d2b24" stroke-width="1.6"/>
     <ellipse cx="156" cy="70" rx="7" ry="6" fill="#3c5a45" stroke="#1d2b24" stroke-width="1.8"/>
+    </g>
     <!-- cabeça -->
     <path d="M114,72 L114,42 L104,28 L92,38 L46,44 L42,52 L46,58 L96,62 L102,74 Z" fill="#3c5a45"/>
     <polyline points="114,48 104,28 92,38" fill="none" stroke="#c49a3a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.92"/>
