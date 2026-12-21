@@ -8,6 +8,8 @@ Este arquivo fica em `docs/`, fora de `public/`, e não vai para o site.
 
 Card: `entrevista-2026-12-alvaro-comin.png` (1080x1080), nesta mesma pasta. Serve para LinkedIn, Facebook, Instagram e WhatsApp. Gerado por `scripts/gerar-cartao-entrevista.mjs`, com o recorte do retrato de frente (o mesmo da página inicial), por ser a foto menos borrada que temos.
 
+Card alternativo: `entrevista-2026-12-alvaro-comin-destaque.png` (1080x1080), no visual do destaque da lista de entrevistas do site (moldura de papel, foto de perfil, rótulo da série, título, resumo da página e curadoria). Usa a foto de perfil com nitidez leve, a mesma da lista; ela é de baixa resolução, por isso aparece pequena.
+
 Dica: o LinkedIn tende a reduzir o alcance de posts com link no corpo. Se preferir, tire a linha do link, publique e cole o endereço no primeiro comentário.
 
 Perfis para marcar: no LinkedIn, Alvaro A Comin (https://www.linkedin.com/in/alvaro-a-comin-0620a21b0/) e Manuel David Masseno, pela curadoria. Não tenho os perfis do professor no Instagram e no Facebook; marcar à mão, se houver.
