@@ -6,6 +6,7 @@ data: 2026-12-21
 resumo: "Sociólogo, professor da USP e ex-presidente do Cebrap, estuda há mais de três décadas o mercado de trabalho brasileiro e, agora, o que a inteligência artificial faz com ele. Sobre aplicativos, segredos de plataforma e as carreiras que a automação alcança primeiro."
 foto: "/entrevistas/alvaro-comin.png"
 foto_avatar: "/entrevistas/alvaro-comin-avatar.png"
+linkedin: "https://www.linkedin.com/in/alvaro-a-comin-0620a21b0/"
 rascunho: true
 ---
 
@@ -15,7 +16,7 @@ Ele mesmo diz dever a sua formação intelectual “muito mais ao Cebrap do que 
 
 <figure class="foto">
 <img src="/entrevistas/alvaro-comin.png" alt="Alvaro A Comin" style="max-width: 220px;" />
-<figcaption>Alvaro A Comin. Foto: Departamento de Sociologia/FFLCH-USP.</figcaption>
+<figcaption><a href="https://www.linkedin.com/in/alvaro-a-comin-0620a21b0/" target="_blank" rel="noopener">Alvaro A Comin</a>. Foto: Departamento de Sociologia/FFLCH-USP.</figcaption>
 </figure>
 
 **1. A sociologia veio pela História, e o trabalho, pelo sindicalismo: o primeiro livro, *Paulínia: petróleo e política* (1990), saiu pelo Cebrap e pelo sindicato dos petroleiros; o doutorado, com Francisco de Oliveira, mapeou a estrutura ocupacional paulistana. Eram trabalhadores com sindicato, patrão e carteira. Hoje, a imagem que domina o debate é a do entregador e do motorista geridos por aplicativo, como se tivessem vindo tomar o lugar daquele trabalhador. O aplicativo está substituindo o emprego formal no Brasil? E basta uma lei para enquadrá-lo?**
