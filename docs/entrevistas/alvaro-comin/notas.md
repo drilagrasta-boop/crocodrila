@@ -30,7 +30,8 @@ Gerada por `build_revisao.py`. São 5 perguntas, montadas a partir das respostas
 
 ## Versão final (21/12/2026)
 
-- 20/12/2026: o professor reenviou o arquivo com as edições dele (anexo "versão revisada (20dez).docx"), guardado aqui como `O outro lado da tela - Alvaro Comin - versão final.docx`.
-- 21/12/2026: página remontada em `src/content/entrevistas/2026-12-alvaro-comin.md` com esse texto, como rascunho (`rascunho: true`). Grafia "Alvaro A Comin" no nome e no texto. Corrigidos dois erros de digitação do arquivo: "ambém" (também) e "não hora de impor" (na hora de impor).
-- Pendente: as duas fotos (`public/entrevistas/alvaro-comin.jpg`, retrato com crédito "Foto: Departamento de Sociologia/FFLCH-USP", e `alvaro-comin-avatar.jpg`, recorte sem a faixa "Open to work"). A página-rascunho de 17/12 e as fotos não chegaram ao GitHub.
-- Publicar só depois do sim da Adriana: trocar `rascunho: true` por `false` e acertar a data.
+- 20/12/2026: o professor reenviou o arquivo com as edições dele (anexo "versão revisada (20dez).docx").
+- 21/12/2026: versão final aprovada pela Adriana, vinda do Drive (pasta "Entrevista Alvaro A Comin - arquivos para o site") e guardada aqui como `O outro lado da tela - Alvaro Comin - versão final.docx`. É o texto do professor com correções de grafia: "ambém" → "também"; "não hora de impor" → "na hora de impor"; "salário-mínimo" → "salário mínimo"; "não se conhece os seus fundamentos" → "não se conhecem"; duas vírgulas entre sujeito e verbo retiradas; "Alvaro A Comin" no título e nas menções.
+- Página em `src/content/entrevistas/2026-12-alvaro-comin.md`, como rascunho (`rascunho: true`), com o texto idêntico ao do .docx final.
+- Fotos: `public/entrevistas/alvaro-comin.png` (retrato, 200 x 238 px, crédito "Foto: Departamento de Sociologia/FFLCH-USP") e `alvaro-comin-avatar.png` (perfil recortado sem a faixa "Open to work", 416 x 416 px).
+- Publicar só depois do sim da Adriana à prévia: trocar `rascunho: true` por `false` e acertar a data.
