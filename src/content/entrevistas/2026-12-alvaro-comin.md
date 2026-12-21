@@ -10,6 +10,7 @@ foto_cartao: "/entrevistas/alvaro-comin-cartao.png"
 foto_destaque_largura: 150
 foto_inicio: "/entrevistas/alvaro-comin-inicio.png"
 linkedin: "https://www.linkedin.com/in/alvaro-a-comin-0620a21b0/"
+curadoria: "Manuel David Masseno"
 rascunho: false
 ---
 
