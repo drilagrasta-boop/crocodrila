@@ -16,11 +16,16 @@ Perfis para marcar: no LinkedIn, Alvaro A Comin (https://www.linkedin.com/in/alv
 
 ## WhatsApp (breve)
 
-Entrevista nova na Toca: *É impossível regular o que não se conhece*, com Alvaro A Comin, sociólogo, professor da USP e ex-presidente do Cebrap.
+Nos Estados Unidos, a Uber aposta no carro sem motorista. No Brasil, no mototáxi. O sociólogo Alvaro A Comin explica a diferença numa frase: "Nos EUA a Uber concorre com o tradicional táxi e com o uso do carro particular; no Brasil, com os ônibus e trens e com o andar a pé."
 
-Ele estuda o mercado de trabalho brasileiro há mais de três décadas e chega à inteligência artificial com dados, não com alarme. Para ele, o aplicativo não está tomando o lugar do emprego formal, e a ameaça às carreiras está em outro lugar: "Se há uma verdadeira ameaça aos empregos e às carreiras tradicionais, na minha opinião, não são as plataformas e sim a automação."
+Professor da USP e ex-presidente do Cebrap, ele estuda o trabalho no Brasil há mais de três décadas. Na nova entrevista de _O Outro Lado da Tela_, conta por que o aplicativo não está acabando com a carteira assinada, por que não se regula um negócio que não mostra seus números e por que, desta vez, a automação bate primeiro à porta da classe média.
 
+*É impossível regular o que não se conhece*
 https://crocodrila.netlify.app/entrevistas/2026-12-alvaro-comin/
+
+_Curadoria de Manuel David Masseno._
+
+Formatação: no WhatsApp, _sublinhado_ vira itálico e *asteriscos* viram negrito. A frase do professor é literal; o resto é paráfrase da entrevista.
 
 ---
 
