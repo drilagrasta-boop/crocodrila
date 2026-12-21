@@ -33,6 +33,26 @@ Formatação: no WhatsApp, _sublinhado_ vira itálico e *asteriscos* viram negri
 
 ## LinkedIn
 
+As bigtechs estão investindo centenas de bilhões de dólares em inteligência artificial. De onde virá o retorno? "Não vai ser com o usuário comum", responde o sociólogo Alvaro A Comin. "E o que as empresas e os governantes mais querem é reduzir sua folha de pagamentos."
+
+Na nova entrevista da série O Outro Lado da Tela, conversei com o professor da USP e ex-presidente do Cebrap, que estuda há mais de três décadas o mercado de trabalho brasileiro. A conversa contraria algumas certezas do debate sobre IA e trabalho:
+
+• A ameaça não é o aplicativo, é a automação, e ela chega agora às carreiras de classe média. Quanto à promessa de que a tecnologia sempre cria mais empregos do que destrói: "Desta vez, pode ser diferente."
+
+• Não se regula plataforma no escuro. Elas não informam quantos trabalham, quantas viagens fazem nem como dividem a tarifa. "É impossível regular o que não se conhece."
+
+• Precário em relação a quê? "Se o rapaz pobre e periférico, sem o diploma secundário, que vive de fazer entregas para um aplicativo estivesse em um emprego formal, que emprego seria esse?"
+
+Leia a entrevista: https://crocodrila.netlify.app/entrevistas/2026-12-alvaro-comin/
+
+Curadoria de Manuel David Masseno.
+
+#InteligenciaArtificial #FuturoDoTrabalho #Plataformas #OOutroLadoDaTela
+
+---
+
+## LinkedIn (versão longa, anterior)
+
 Nos Estados Unidos, a Uber investe no carro sem motorista. No Brasil, investe no mototáxi. A explicação do professor Alvaro A Comin cabe numa frase: "Nos EUA a Uber concorre com o tradicional táxi e com o uso do carro particular; no Brasil, com os ônibus e trens e com o andar a pé."
 
 Na nova entrevista da série O Outro Lado da Tela, conversei com o sociólogo, professor da USP e ex-presidente do Cebrap, que estuda há mais de três décadas o mercado de trabalho brasileiro. A conversa contraria algumas certezas do debate sobre IA e trabalho.
