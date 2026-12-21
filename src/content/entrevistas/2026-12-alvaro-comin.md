@@ -7,7 +7,7 @@ resumo: "Sociólogo, professor da USP e ex-presidente do Cebrap, estuda há mais
 foto: "/entrevistas/alvaro-comin.png"
 foto_avatar: "/entrevistas/alvaro-comin-avatar.png"
 linkedin: "https://www.linkedin.com/in/alvaro-a-comin-0620a21b0/"
-rascunho: true
+rascunho: false
 ---
 
 A carreira de Alvaro A Comin se confunde com a do Cebrap, o Centro Brasileiro de Análise e Planejamento, onde entrou no fim dos anos 1980 e foi diretor científico (2000-2005), presidente (2005-2008) e editor da revista *Novos Estudos*. É professor do Departamento de Sociologia da Universidade de São Paulo desde 1999, com pós-doutorado no Institute for Employment Research da Universidade de Warwick (2010), e foi consultor da Organização Internacional do Trabalho (OIT) e da Comissão Econômica para a América Latina e o Caribe (CEPAL). Pensou o centro de São Paulo em *Caminhos para o Centro* (2004) e mapeou a economia da cidade no atlas *Metamorfoses Paulistanas* (2012). Escreveu sobre desenvolvimento e desigualdade no Brasil entre 1960 e 2010 e sobre a passagem dos jovens da escola para o trabalho. Em 2024, coorganizou *Inteligência Artificial: Democracia e Impactos Sociais*. Sete anos antes, tinha dado a um ensaio sobre a crise brasileira um título que bem poderia estar na porta da Toca, de onde escrevemos sobre IA e trabalho: *O futuro não é mais o que costumava ser*.
