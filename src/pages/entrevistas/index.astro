@@ -26,7 +26,7 @@ const iniciais = (nome: string) => nome.split(/\s+/).slice(0, 2).map((p) => p[0]
 
   {destaque && (
     <section class="wrap">
-      <a href={`/entrevistas/${destaque.id}`} class="feat">
+      <a href={`/entrevistas/${destaque.id}`} class="feat" style={destaque.data.foto_destaque_largura ? `--feat-foto: ${destaque.data.foto_destaque_largura}px` : undefined}>
         <div class="feat-portrait-col">
           <div class="feat-portrait" aria-hidden="true">
             {destaque.data.foto
@@ -73,7 +73,7 @@ const iniciais = (nome: string) => nome.split(/\s+/).slice(0, 2).map((p) => p[0]
   .head { padding-top: clamp(2.5rem, 6vw, 4.5rem); }
   .lead { margin-top: 1rem; font-size: 1.2rem; color: var(--ink-soft); text-align: justify; text-wrap: pretty; }
 
-  .feat { display: grid; grid-template-columns: 220px 1fr; gap: clamp(1.4rem, 4vw, 2.6rem); margin-top: 2.4rem; text-decoration: none; color: inherit; border: 1.5px solid var(--ink); border-radius: var(--radius); background: #fffdf6; padding: clamp(1.4rem, 4vw, 2.4rem); box-shadow: var(--shadow-doc); transition: transform .2s ease, box-shadow .2s ease; }
+  .feat { display: grid; grid-template-columns: var(--feat-foto, 220px) 1fr; gap: clamp(1.4rem, 4vw, 2.6rem); margin-top: 2.4rem; text-decoration: none; color: inherit; border: 1.5px solid var(--ink); border-radius: var(--radius); background: #fffdf6; padding: clamp(1.4rem, 4vw, 2.4rem); box-shadow: var(--shadow-doc); transition: transform .2s ease, box-shadow .2s ease; }
   .feat:hover { transform: translateY(-3px); box-shadow: 0 1px 0 var(--ink), 0 26px 50px -30px rgba(27,26,22,.6); }
   .feat-portrait-col { display: flex; flex-direction: column; gap: 0.55rem; }
   .feat-portrait { aspect-ratio: 1; border-radius: var(--radius); overflow: hidden; background: linear-gradient(150deg, var(--jacare), var(--jacare-deep)); display: grid; place-items: center; border: 1px solid var(--line-strong); }

@@ -6,6 +6,8 @@ data: 2026-12-21
 resumo: "Sociólogo, professor da USP e ex-presidente do Cebrap, estuda há mais de três décadas o mercado de trabalho brasileiro e, agora, o que a inteligência artificial faz com ele. Sobre aplicativos, segredos de plataforma e as carreiras que a automação alcança primeiro."
 foto: "/entrevistas/alvaro-comin.png"
 foto_avatar: "/entrevistas/alvaro-comin-avatar.png"
+foto_cartao: "/entrevistas/alvaro-comin-cartao.png"
+foto_destaque_largura: 150
 foto_inicio: "/entrevistas/alvaro-comin-inicio.png"
 linkedin: "https://www.linkedin.com/in/alvaro-a-comin-0620a21b0/"
 rascunho: false

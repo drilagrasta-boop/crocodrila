@@ -56,6 +56,7 @@ const entrevistas = defineCollection({
     foto: z.string().optional(),        // caminho de uma foto em /public (opcional) — usada no compartilhamento/OG e como fallback do avatar
     foto_avatar: z.string().optional(), // recorte fechado no rosto p/ o avatar redondo; se ausente, usa `foto`
     foto_cartao: z.string().optional(), // foto dos cartões (home e lista) quando deve diferir do avatar da página; se ausente, usa `foto_avatar`
+    foto_destaque_largura: z.number().optional(), // largura (px) da foto no destaque da lista de entrevistas, para fotos de baixa resolução; se ausente, 220
     foto_inicio: z.string().optional(), // foto do destaque na página inicial, quando deve diferir da dos cartões; se ausente, usa `foto_cartao`
     foto_legenda: z.string().optional(),// legenda da foto (ex.: "Autorretrato")
     linkedin: z.string().url().optional(), // perfil do entrevistado no LinkedIn (link no rodapé)
