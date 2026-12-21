@@ -27,3 +27,10 @@ Gerada por `build_revisao.py`. São 5 perguntas, montadas a partir das respostas
 
 - Foto (e crédito).
 - Título decidido em 12/12: "É impossível regular o que não se conhece" (frase dele, resposta 3). Substituiu "Nem a CLT no Uber, nem o Uber sem lei".
+
+## Versão final (21/12/2026)
+
+- 20/12/2026: o professor reenviou o arquivo com as edições dele (anexo "versão revisada (20dez).docx"), guardado aqui como `O outro lado da tela - Alvaro Comin - versão final.docx`.
+- 21/12/2026: página remontada em `src/content/entrevistas/2026-12-alvaro-comin.md` com esse texto, como rascunho (`rascunho: true`). Grafia "Alvaro A Comin" no nome e no texto. Corrigidos dois erros de digitação do arquivo: "ambém" (também) e "não hora de impor" (na hora de impor).
+- Pendente: as duas fotos (`public/entrevistas/alvaro-comin.jpg`, retrato com crédito "Foto: Departamento de Sociologia/FFLCH-USP", e `alvaro-comin-avatar.jpg`, recorte sem a faixa "Open to work"). A página-rascunho de 17/12 e as fotos não chegaram ao GitHub.
+- Publicar só depois do sim da Adriana: trocar `rascunho: true` por `false` e acertar a data.
