@@ -16,9 +16,9 @@ Perfis para marcar: no LinkedIn, Alvaro A Comin (https://www.linkedin.com/in/alv
 
 ## WhatsApp (breve)
 
-Nos Estados Unidos, a Uber aposta no carro sem motorista. No Brasil, no mototáxi. O sociólogo Alvaro A Comin explica a diferença numa frase: "Nos EUA a Uber concorre com o tradicional táxi e com o uso do carro particular; no Brasil, com os ônibus e trens e com o andar a pé."
+Nos Estados Unidos, a Uber aposta no carro sem motorista. No Brasil, no mototáxi. Alvaro A Comin explica a diferença numa frase: "Nos EUA a Uber concorre com o tradicional táxi e com o uso do carro particular; no Brasil, com os ônibus e trens e com o andar a pé."
 
-Professor da USP e ex-presidente do Cebrap, ele estuda o trabalho no Brasil há mais de três décadas. Na nova entrevista de _O Outro Lado da Tela_, conta por que o aplicativo não está acabando com a carteira assinada, por que não se regula um negócio que não mostra seus números e por que, desta vez, a automação bate primeiro à porta da classe média.
+Na nova entrevista da série _O Outro Lado da Tela_, conversei com o sociólogo, professor da USP e ex-presidente do Cebrap, que estuda há mais de três décadas o mercado de trabalho brasileiro. A conversa contraria algumas certezas do debate sobre IA e trabalho: o aplicativo não está acabando com a carteira assinada, não se regula um negócio que não mostra seus números e, desta vez, a automação bate primeiro à porta da classe média.
 
 *É impossível regular o que não se conhece*
 https://crocodrila.netlify.app/entrevistas/2026-12-alvaro-comin/
