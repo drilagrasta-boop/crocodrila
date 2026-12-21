@@ -1,22 +1,20 @@
 ---
 convidado: "Alvaro A Comin"
-papel: "Sociólogo · professor do Departamento de Sociologia da USP · ex-presidente do Cebrap"
+papel: "Sociólogo, professor da USP e ex-presidente do Cebrap"
 titulo: "É impossível regular o que não se conhece"
 data: 2026-12-21
-resumo: "Sobre aplicativos, segredos de plataforma e as carreiras que a automação alcança primeiro."
+resumo: "Sociólogo, professor da USP e ex-presidente do Cebrap, estuda há mais de três décadas o mercado de trabalho brasileiro e, agora, o que a inteligência artificial faz com ele. Sobre aplicativos, segredos de plataforma e as carreiras que a automação alcança primeiro."
 foto: "/entrevistas/alvaro-comin.png"
 foto_avatar: "/entrevistas/alvaro-comin-avatar.png"
 rascunho: true
 ---
 
-> Se há uma verdadeira ameaça aos empregos e às carreiras tradicionais, na minha opinião, não são as plataformas e sim a automação.
+A carreira de Alvaro A Comin se confunde com a do Cebrap, o Centro Brasileiro de Análise e Planejamento, onde entrou no fim dos anos 1980 e foi diretor científico (2000-2005), presidente (2005-2008) e editor da revista *Novos Estudos*. É professor do Departamento de Sociologia da Universidade de São Paulo desde 1999, com pós-doutorado no Institute for Employment Research da Universidade de Warwick (2010), e foi consultor da Organização Internacional do Trabalho (OIT) e da Comissão Econômica para a América Latina e o Caribe (CEPAL). Pensou o centro de São Paulo em *Caminhos para o Centro* (2004) e mapeou a economia da cidade no atlas *Metamorfoses Paulistanas* (2012). Escreveu sobre desenvolvimento e desigualdade no Brasil entre 1960 e 2010 e sobre a passagem dos jovens da escola para o trabalho. Em 2024, coorganizou *Inteligência Artificial: Democracia e Impactos Sociais*. Sete anos antes, tinha dado a um ensaio sobre a crise brasileira um título que bem poderia estar na porta da Toca, de onde escrevemos sobre IA e trabalho: *O futuro não é mais o que costumava ser*.
 
-*A carreira de Alvaro A Comin se confunde com a do Cebrap, o Centro Brasileiro de Análise e Planejamento, onde entrou no fim dos anos 1980 e foi diretor científico (2000-2005), presidente (2005-2008) e editor da revista *Novos Estudos*. É professor do Departamento de Sociologia da Universidade de São Paulo desde 1999, com pós-doutorado no Institute for Employment Research da Universidade de Warwick (2010), e foi consultor da Organização Internacional do Trabalho (OIT) e da Comissão Econômica para a América Latina e o Caribe (CEPAL). Pensou o centro de São Paulo em *Caminhos para o Centro* (2004) e mapeou a economia da cidade no atlas *Metamorfoses Paulistanas* (2012). Escreveu sobre desenvolvimento e desigualdade no Brasil entre 1960 e 2010 e sobre a passagem dos jovens da escola para o trabalho. Em 2024, coorganizou *Inteligência Artificial: Democracia e Impactos Sociais*. Sete anos antes, tinha dado a um ensaio sobre a crise brasileira um título que bem poderia estar na porta da Toca, de onde escrevemos sobre IA e trabalho: *O futuro não é mais o que costumava ser*.*
-
-*Ele mesmo diz dever a sua formação intelectual “muito mais ao Cebrap do que à universidade”, e atribui à sorte de ter convivido ali com alguns dos melhores intelectuais do país. Dessa escola, a de pensar o Brasil em grupo e com pesquisa empírica, vem o tom com que chega à inteligência artificial. Conversamos sobre o que os aplicativos fazem com o trabalho informal, sobre o segredo que protege as plataformas da regulação e sobre as carreiras que a automação alcança primeiro.*
+Ele mesmo diz dever a sua formação intelectual “muito mais ao Cebrap do que à universidade”, e atribui à sorte de ter convivido ali com alguns dos melhores intelectuais do país. Dessa escola, a de pensar o Brasil em grupo e com pesquisa empírica, vem o tom com que chega à inteligência artificial. Conversamos sobre o que os aplicativos fazem com o trabalho informal, sobre o segredo que protege as plataformas da regulação e sobre as carreiras que a automação alcança primeiro.
 
 <figure class="foto">
-<img src="/entrevistas/alvaro-comin.png" alt="Retrato de Alvaro A Comin em um pátio interno, com estrutura de concreto ao fundo: cabelo grisalho curto, barba por fazer, camisa cinza-clara, olhar voltado para a câmera" style="max-width: 220px;" />
+<img src="/entrevistas/alvaro-comin.png" alt="Alvaro A Comin" style="max-width: 220px;" />
 <figcaption>Alvaro A Comin. Foto: Departamento de Sociologia/FFLCH-USP.</figcaption>
 </figure>
 
