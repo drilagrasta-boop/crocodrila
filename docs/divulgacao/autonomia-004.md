@@ -17,11 +17,11 @@ Imagem: nesta mesma pasta, `autonomia-004.png` (1080x1080, Instagram, WhatsApp e
 
 ## WhatsApp
 
-Saiu a AutonomIA nº 4, a resenha crítica das quartas: "Matéria não apreciada". Por causa do recesso, ela chega um dia antes, nesta terça.
+Antecipamos a AutonomIA nº 4, nossa resenha crítica: "Matéria não apreciada". Por causa do recesso, ela chega um dia antes, nesta terça.
 
 *O marco da IA fica para fevereiro.* A Câmara dos Deputados encerrou o ano sem votar o projeto. A ficha oficial registra: "Matéria não apreciada em face do encerramento da Ordem do Dia."
 
-*Quatro estados contra a corrida.* Nos Estados Unidos, dois estados democratas e dois republicanos pedem à Justiça que as maiores empresas de IA parem até haver verificação independente.
+*Quatro estados contra a corrida.* Nos Estados Unidos, dois estados democratas e dois republicanos pedem à Justiça que algumas das maiores empresas de IA parem de desenvolver e lançar sistemas de alto risco até haver verificação independente.
 
 *A rolagem infinita tem preço.* A Comissão Europeia multa o TikTok em € 1,91 bilhão pelo desenho do aplicativo. E o Google aceita pagar US$ 1 bilhão para encerrar a acusação de ter ligado o Gemini, sem aval dos pais, nas contas de crianças.
 
@@ -37,6 +37,8 @@ Saiu a AutonomIA nº 4, a resenha crítica das quartas: "Matéria não apreciada
 
 https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
 
+A AutonomIA entra em recesso a partir de 23/12 e volta em 06/01, com a edição nº 5.
+
 Boa leitura e boas festas!
 Adriana Aneli
 
@@ -50,7 +52,7 @@ Com essa frase, a ficha da Câmara dos Deputados registrou, em 21 de dezembro, o
 
 Fora do Brasil, a semana foi de decisões. É o que conta a AutonomIA nº 4, que saiu hoje:
 
-- Quatro estados americanos, dois democratas e dois republicanos, pedem à Justiça que as maiores empresas de IA parem até haver verificação independente.
+- Quatro estados americanos, dois democratas e dois republicanos, pedem à Justiça que algumas das maiores empresas de IA parem de desenvolver e lançar sistemas de alto risco até haver verificação independente.
 - A Comissão Europeia multa o TikTok em € 1,91 bilhão pelo desenho do aplicativo e manda desativar a rolagem infinita.
 - O Google aceita pagar US$ 1 bilhão para encerrar a acusação de ter ligado o Gemini, sem aval dos pais, nas contas de menores de 13 anos.
 - O Congresso dos Estados Unidos aprova em três dias, sem voto contrário na Câmara, os controles de exportação de chips. China e Comissão Europeia reagem.
@@ -69,7 +71,7 @@ https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
 
 "Matéria não apreciada." Foi assim que a ficha da Câmara dos Deputados registrou o marco legal da IA em 2026: a votação ficou para fevereiro.
 
-Saiu a AutonomIA nº 4, a resenha crítica da semana em IA que assino às quartas no site da Condenados à Atualização em IA. Por causa do recesso, ela saiu um dia antes, nesta terça. Na edição, também: os quatro estados americanos que pedem à Justiça uma pausa das maiores empresas de IA, a multa europeia ao TikTok, a lei dos chips, a greve de enfermeiras por garantias sobre a IA e os catadores que pedem para executar os próprios projetos.
+Saiu a AutonomIA nº 4, a resenha crítica da semana em IA que assino às quartas no site da Condenados à Atualização em IA. Por causa do recesso, ela saiu um dia antes, nesta terça. Na edição, também: os quatro estados americanos que pedem à Justiça que algumas das maiores empresas de IA parem de desenvolver e lançar sistemas de alto risco, a multa europeia ao TikTok, a lei dos chips, a greve de enfermeiras por garantias sobre a IA e os catadores que pedem para executar os próprios projetos.
 
 https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
 
@@ -89,7 +91,7 @@ O cadastro oficial conta 897 organizações de catadores. A triagem é manual em
 
 A carta agradece os recursos e pede um plano nacional que garanta a execução dos projetos pelas próprias organizações de catadores.
 
-Na AutonomIA nº 4, também: o marco legal da IA, que a Câmara dos Deputados deixou para fevereiro; os quatro estados americanos que pedem à Justiça uma pausa das maiores empresas de IA; a multa europeia ao TikTok; e a greve de enfermeiras da Califórnia por garantias sobre a IA.
+Na AutonomIA nº 4, também: o marco legal da IA, que a Câmara dos Deputados deixou para fevereiro; os quatro estados americanos que pedem à Justiça que algumas das maiores empresas de IA parem de desenvolver e lançar sistemas de alto risco; a multa europeia ao TikTok; e a greve de enfermeiras da Califórnia por garantias sobre a IA.
 
 Link na bio: crocodrila.netlify.app/autonomia
 
@@ -110,7 +112,7 @@ Link na bio: crocodrila.netlify.app/autonomia
 
 "Matéria não apreciada em face do encerramento da Ordem do Dia." Com essa frase, a ficha da Câmara dos Deputados registrou, em 21 de dezembro, o destino do marco legal da IA em 2026. A votação ficou para fevereiro, e a edição conta o que o parecer prevê, quantas emendas se acumularam e quem pediu tempo.
 
-Fora do Brasil, a semana foi de decisões. Quatro estados americanos, dois democratas e dois republicanos, pedem à Justiça que as maiores empresas de IA parem até haver verificação independente. A Comissão Europeia multa o TikTok em € 1,91 bilhão pelo desenho do aplicativo. O Google aceita pagar US$ 1 bilhão para encerrar a acusação de ter ligado o Gemini, sem aval dos pais, nas contas de menores de 13 anos.
+Fora do Brasil, a semana foi de decisões. Quatro estados americanos, dois democratas e dois republicanos, pedem à Justiça que algumas das maiores empresas de IA parem de desenvolver e lançar sistemas de alto risco até haver verificação independente. A Comissão Europeia multa o TikTok em € 1,91 bilhão pelo desenho do aplicativo. O Google aceita pagar US$ 1 bilhão para encerrar a acusação de ter ligado o Gemini, sem aval dos pais, nas contas de menores de 13 anos.
 
 O Congresso dos Estados Unidos aprova em três dias os controles de exportação de chips, e a China reúne em Xangai a organização mundial de IA que criou, com o Brasil entre os membros. Na Índia, um tribunal anula quase 30 decisões fundiárias atribuídas à IA.
 
@@ -124,7 +126,7 @@ Por causa do recesso, esta edição saiu maior: são 17 notas.
 
 [Ler a AutonomIA nº 4](https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/)
 
-Por causa do recesso, esta edição saiu um dia antes, na terça-feira, 22 de dezembro. O site para em 24 de dezembro e volta em 6 de janeiro de 2027, com a AutonomIA nº 5.
+Por causa do recesso, esta edição saiu um dia antes, na terça-feira, 22 de dezembro. O site para em 23 de dezembro e volta em 6 de janeiro de 2027, com a AutonomIA nº 5.
 
 Boas festas, e até a volta!
 Adriana Aneli
