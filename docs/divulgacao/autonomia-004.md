@@ -1,7 +1,7 @@
 # AutonomIA nº 4: textos de divulgação
 
-Edição: nº 4, "Matéria não apreciada", de 23 de dezembro de 2026 (fatos de 16 a 22 de dezembro)
-Link (só funciona depois da publicação): https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
+Edição: nº 4, "Matéria não apreciada", de 22 de dezembro de 2026, terça-feira, antecipada em um dia por causa do recesso (fatos de 16 a 22 de dezembro)
+Link: https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
 Página da seção: https://crocodrila.netlify.app/autonomia/
 Assina: Adriana Aneli
 
@@ -17,7 +17,7 @@ Imagem: nesta mesma pasta, `autonomia-004.png` (1080x1080, Instagram, WhatsApp e
 
 ## WhatsApp
 
-Saiu a AutonomIA nº 4, a resenha crítica das quartas: "Matéria não apreciada".
+Saiu a AutonomIA nº 4, a resenha crítica das quartas: "Matéria não apreciada". Por causa do recesso, ela chega um dia antes, nesta terça.
 
 *O marco da IA fica para fevereiro.* A Câmara dos Deputados encerrou o ano sem votar o projeto. A ficha oficial registra: "Matéria não apreciada em face do encerramento da Ordem do Dia."
 
@@ -69,7 +69,7 @@ https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
 
 "Matéria não apreciada." Foi assim que a ficha da Câmara dos Deputados registrou o marco legal da IA em 2026: a votação ficou para fevereiro.
 
-Saiu a AutonomIA nº 4, a resenha crítica da semana em IA que assino às quartas no site da Condenados à Atualização em IA. Na edição, também: os quatro estados americanos que pedem à Justiça uma pausa das maiores empresas de IA, a multa europeia ao TikTok, a lei dos chips, a greve de enfermeiras por garantias sobre a IA e os catadores que pedem para executar os próprios projetos.
+Saiu a AutonomIA nº 4, a resenha crítica da semana em IA que assino às quartas no site da Condenados à Atualização em IA. Por causa do recesso, ela saiu um dia antes, nesta terça. Na edição, também: os quatro estados americanos que pedem à Justiça uma pausa das maiores empresas de IA, a multa europeia ao TikTok, a lei dos chips, a greve de enfermeiras por garantias sobre a IA e os catadores que pedem para executar os próprios projetos.
 
 https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
 
@@ -124,7 +124,7 @@ Por causa do recesso, esta edição saiu maior: são 17 notas.
 
 [Ler a AutonomIA nº 4](https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/)
 
-O site para em 24 de dezembro e volta em 6 de janeiro de 2027, com a AutonomIA nº 5.
+Por causa do recesso, esta edição saiu um dia antes, na terça-feira, 22 de dezembro. O site para em 24 de dezembro e volta em 6 de janeiro de 2027, com a AutonomIA nº 5.
 
 Boas festas, e até a volta!
 Adriana Aneli
@@ -134,7 +134,7 @@ Adriana Aneli
 ## Pontos para conferir antes de postar
 
 - Só postar depois que o link abrir.
-- A edição foi fechada e publicada na terça, 22, com a data de quarta, 23. Três fatos estavam em aberto no fechamento e os textos não os dão como concluídos: a sanção ou o veto do projeto americano dos chips, a sanção ou o veto da lei dos mercados digitais e o fim da greve da Kaiser (prevista para terminar às 7h de 23, hora da Califórnia). Se algum mudar antes da postagem, os trechos "vai à sanção" e "param 48 horas" são os que cabe rever.
+- A edição foi fechada e publicada na terça, 22 de dezembro, um dia antes do habitual, por causa do recesso (decisão da editora); a data da edição é 22. Três fatos estavam em aberto no fechamento e os textos não os dão como concluídos: a sanção ou o veto do projeto americano dos chips, a sanção ou o veto da lei dos mercados digitais e o fim da greve da Kaiser (prevista para terminar às 7h de 23, hora da Califórnia). Se algum mudar antes da postagem, os trechos "vai à sanção" e "param 48 horas" são os que cabe rever.
 - "Aprova em três dias": projeto apresentado e aprovado no Senado em 19 de dezembro e votado na Câmara em 21.
 - "Para encerrar a acusação": o Google não admite nem nega; os textos não dizem que ele violou a lei.
 - Marco da IA: os textos só descrevem (a ficha, a data, fevereiro). Nenhum adjetivo sobre o Congresso.
