@@ -2,6 +2,7 @@
 
 Edição: nº 4, "Matéria não apreciada", de 22 de dezembro de 2026, terça-feira, antecipada em um dia por causa do recesso (fatos de 16 a 22 de dezembro)
 Link: https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
+Link para compartilhar (prévia de Natal, com a Crocodrila de Papai Noel; leva direto à edição): https://crocodrila.netlify.app/natal/
 Página da seção: https://crocodrila.netlify.app/autonomia/
 Assina: Adriana Aneli
 
@@ -37,7 +38,7 @@ Antecipamos a AutonomIA nº 4, nossa resenha crítica: "Matéria não apreciada"
 
 *E ainda:* quem empresta para os data centers, quem fica no escuro primeiro, o casamento dos agentes, a lista dos 500 artigos científicos, a terra e a máquina na Índia e a literatura depois da máquina.
 
-https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
+https://crocodrila.netlify.app/natal/
 
 A AutonomIA entra em recesso a partir de 23/12 e volta em 06/01, com a edição nº 5.
 
@@ -63,7 +64,7 @@ Fora do Brasil, a semana foi de decisões. É o que conta a AutonomIA nº 4, que
 
 A edição termina com os catadores de materiais recicláveis. O governo federal lançou edital de R$ 50 milhões para levar tecnologia às cooperativas, por meio de empresas. Em carta, o movimento nacional dos catadores pede que as próprias organizações executem os projetos, e escreve: "Nada sobre nós, sem nós."
 
-https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
+https://crocodrila.netlify.app/natal/
 
 #InteligenciaArtificial #Direito #GovernançaDaIA #MarcoLegalDaIA
 
@@ -75,7 +76,7 @@ https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
 
 Saiu a AutonomIA nº 4, a resenha crítica da semana em IA que assino às quartas no site da Condenados à Atualização em IA. Por causa do recesso, ela saiu um dia antes, nesta terça. Na edição, também: os quatro estados americanos que pedem à Justiça que algumas das maiores empresas de IA parem de desenvolver e lançar sistemas de alto risco, a multa europeia ao TikTok, a lei dos chips, a greve de enfermeiras por garantias sobre a IA e os catadores que pedem para executar os próprios projetos.
 
-https://crocodrila.netlify.app/autonomia/2026-12-23-autonomia-004/
+https://crocodrila.netlify.app/natal/
 
 #InteligenciaArtificial #Direito #GovernançaDaIA
 
