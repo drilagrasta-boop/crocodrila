@@ -13,6 +13,8 @@ Selo para o e-mail: `autonomia-004-selo.png` (600x600), publicado também em `pu
 
 Imagem: nesta mesma pasta, `autonomia-004.png` (1080x1080, Instagram, WhatsApp e afins) e `autonomia-004-linkedin.png` (1200x627, LinkedIn).
 
+Versão de Natal (a Crocodrila de Papai Noel, pedido da editora em 22/12/2026): `autonomia-004-natal.png` (1080x1080), `autonomia-004-natal-linkedin.png` (1200x627) e `autonomia-004-natal-selo.png` (600x600), geradas por `node scripts/gerar-natal-autonomia.mjs 4 docs/divulgacao`.
+
 ---
 
 ## WhatsApp
