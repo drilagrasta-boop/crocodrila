@@ -86,13 +86,7 @@ https://crocodrila.netlify.app/natal/
 
 "Nada sobre nós, sem nós."
 
-A frase está na carta que o Movimento Nacional dos Catadores de Materiais Recicláveis publicou em 21 de dezembro, três dias depois do fim da 13ª ExpoCatadores, em São Paulo.
-
-No encontro, o governo federal anunciou linhas de R$ 274,8 milhões para a categoria. Uma parte é tecnologia: um edital de R$ 50 milhões para soluções como roteirização da coleta e triagem automatizada. Pela nota do ministério, a empresa proponente recebe os recursos e responde pela gestão; ao final, a solução é doada à cooperativa parceira.
-
-O cadastro oficial conta 897 organizações de catadores. A triagem é manual em 78,21% delas e mecanizada em 0,45%.
-
-A carta agradece os recursos e pede um plano nacional que garanta a execução dos projetos pelas próprias organizações de catadores.
+A frase está na carta do Movimento Nacional dos Catadores de Materiais Recicláveis, de 21 de dezembro. Três dias antes, o governo federal lançou um edital de R$ 50 milhões para levar tecnologia às cooperativas, por meio de empresas. A triagem é manual em 78,21% das organizações de catadores. A carta agradece os recursos e pede que as próprias organizações executem os projetos.
 
 Na AutonomIA nº 4, também: o marco legal da IA, que a Câmara dos Deputados deixou para fevereiro; os quatro estados americanos que pedem à Justiça que algumas das maiores empresas de IA parem de desenvolver e lançar sistemas de alto risco; a multa europeia ao TikTok; e a greve de enfermeiras da Califórnia por garantias sobre a IA.
 
