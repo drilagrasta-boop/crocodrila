@@ -1,6 +1,7 @@
 import { getCollection } from 'astro:content';
 import { gerarArte, gerarSelo, gerarSeloComemorativo, gerarSeloAutonomia, gerarCartaoAutonomia } from '../../lib/og/cartao.mjs';
 import { publicadas } from '../../lib/autonomia.mjs';
+import { ARTE_ESPECIAL_AUTONOMIA } from '../../lib/og/arte-natal.mjs';
 import { CROCODRILA, svgDataUri, POSES, ARTES_HOBBY, ARTES_ENSAIO, ARTE_ENSAIOS, ARTE_ANIVERSARIO, ARTE_VIGESIMA, ARTE_TRIGESIMA, ARTE_AUTONOMIA } from '../../lib/og/artes.mjs';
 
 export async function getStaticPaths() {
@@ -55,7 +56,7 @@ export async function GET({ props }) {
     const n = entry.data.numero;
     png = n === 0
       ? await gerarSeloAutonomia('Piloto', svgDataUri(ARTE_AUTONOMIA))
-      : await gerarCartaoAutonomia(n, svgDataUri(ARTE_AUTONOMIA));
+      : await gerarCartaoAutonomia(n, svgDataUri(ARTE_ESPECIAL_AUTONOMIA[n] ?? ARTE_AUTONOMIA));
   }
   if (tipo === 'secao-autonomia') {
     png = await gerarSeloAutonomia('Toda quarta', svgDataUri(ARTE_AUTONOMIA));
