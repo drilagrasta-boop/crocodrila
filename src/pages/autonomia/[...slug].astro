@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import SeloAutonomia from '../../components/SeloAutonomia.astro';
+import { ARTE_ESPECIAL_AUTONOMIA } from '../../lib/og/arte-natal.mjs';
 import { getCollection, render } from 'astro:content';
 import { publicadas, rotuloNumero, tituloItem, semana, AVISO_AUTONOMIA, CONTATO_AUTONOMIA, DECLARACAO_IA, FECHO_AUTONOMIA, AGRADECIMENTO_AUTONOMIA, AGRADECIMENTO_DESDE } from '../../lib/autonomia.mjs';
 
@@ -44,7 +45,7 @@ const chamadas = destaques.map((d) => {
           <p class="ed-dateline mono">{semana(periodo_inicio, periodo_fim)}</p>
           <p class="ed-resumo measure">{resumo}</p>
         </div>
-        <SeloAutonomia rotulo={numero === 0 ? 'piloto' : `nº ${String(numero).padStart(3, '0')}`} />
+        <SeloAutonomia rotulo={numero === 0 ? 'piloto' : `nº ${String(numero).padStart(3, '0')}`} arte={ARTE_ESPECIAL_AUTONOMIA[numero]} />
       </div>
 
       {destaques.length > 0 && (

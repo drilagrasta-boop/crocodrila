@@ -1,11 +1,11 @@
 ---
 // Selo da AutonomIA: a Crocodrila lendo o jornal, dentro do carimbo tracejado da casa.
 import { ARTE_AUTONOMIA } from '../lib/og/artes.mjs';
-interface Props { rotulo?: string }
-const { rotulo = 'toda quarta' } = Astro.props;
+interface Props { rotulo?: string; arte?: string }
+const { rotulo = 'toda quarta', arte = ARTE_AUTONOMIA } = Astro.props;
 ---
 <div class="selo-autonomia" aria-hidden="true">
-  <div class="arte" set:html={ARTE_AUTONOMIA} />
+  <div class="arte" set:html={arte} />
   <span class="mono">AUTONOM<b>IA</b><br />{rotulo.toUpperCase()}</span>
 </div>
 <style>
